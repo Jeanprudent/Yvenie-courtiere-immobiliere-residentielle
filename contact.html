@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact – Yvenie Jean Baptiste | Courtière Immobilière Rive-Sud de Montréal</title>
+<meta name="description" content="Contactez Yvenie Jean Baptiste, courtière immobilière résidentielle sur la Rive-Sud de Montréal. Disponible tous les jours de 8h à 20h. Réponse rapide garantie. Appelez le 514 571-7582.">
+<meta property="og:title" content="Contact – Yvenie Jean Baptiste | Courtière Immobilière Rive-Sud">
+<meta property="og:description" content="À vos côtés avec transparence et dévouement. Contactez Yvenie Jean Baptiste pour votre projet immobilier sur la Rive-Sud de Montréal.">
+<meta property="og:type" content="website">
+
+<!-- Schema.org LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Yvenie Jean Baptiste",
+  "description": "Courtière Immobilière Résidentielle – Rive-Sud de Montréal",
+  "telephone": "+15145717582",
+  "email": "y-jean-baptiste@hotmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "478 Rue des Gaillardes",
+    "addressRegion": "QC",
+    "addressCountry": "CA"
+  },
+  "openingHours": "Mo-Su 08:00-20:00",
+  "areaServed": ["Longueuil","Brossard","Sainte-Julie","Saint-Hubert","Carignan","Mont-Saint-Hilaire","Beloeil","Candiac","Rive-Sud de Montréal"]
+}
+</script>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Iconify -->
+<script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js"></script>
+
+<style>
+/* ============================================================
+   DESIGN TOKENS – Yvenie Jean Baptiste
+   Palette: Mauve Premium · Or Élégant · Noir Profond
+============================================================ */
+:root {
+  --mauve:        #7B5EA7;
+  --mauve-deep:   #5C3D8F;
+  --mauve-light:  #A68CC4;
+  --mauve-pale:   #F2EDF8;
+  --or:           #C9A84C;
+  --or-light:     #E2C97A;
+  --or-pale:      #FBF5E6;
+  --noir:         #0E0E0E;
+  --noir-soft:    #1A1A1A;
+  --gris:         #2E2E2E;
+  --gris-mid:     #6B6B6B;
+  --gris-light:   #F5F3F7;
+  --blanc:        #FFFFFF;
+  --blanc-off:    #FAFAF8;
+
+  --font-titre:   'Cormorant Garamond', Georgia, serif;
+  --font-corps:   'Jost', system-ui, sans-serif;
+
+  --radius-sm:    6px;
+  --radius-md:    12px;
+  --radius-lg:    20px;
+  --radius-xl:    32px;
+
+  --shadow-sm:    0 2px 12px rgba(123,94,167,0.10);
+  --shadow-md:    0 8px 32px rgba(123,94,167,0.16);
+  --shadow-lg:    0 20px 60px rgba(0,0,0,0.14);
+
+  --transition:       0.35s cubic-bezier(0.4,0,0.2,1);
+  --transition-fast:  0.2s ease;
+
+  --max-w:        1200px;
+  --section-pad:  100px;
+}
+
+/* RESET */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; overflow-x: hidden; }
+body {
+  font-family: var(--font-corps);
+  color: var(--gris);
+  background: var(--blanc);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a  { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ============================================================
+   UTILITAIRES
+============================================================ */
+.container {
+  max-width: var(--max-w);
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.section-pad    { padding: var(--section-pad) 0; }
+.section-pad-sm { padding: 60px 0; }
+
+.label-eyebrow {
+  font-family: var(--font-corps);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--or);
+  margin-bottom: 16px;
+  display: block;
+}
+.titre-h2 {
+  font-family: var(--font-titre);
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--noir);
+  margin-bottom: 24px;
+}
+.titre-h2 em { font-style: italic; color: var(--mauve); }
+.texte-lead {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--gris-mid);
+  max-width: 620px;
+}
+.divider-or {
+  width: 48px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--or), var(--or-light));
+  margin: 20px 0 32px;
+  border-radius: 2px;
+}
+
+/* BOUTONS */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-corps);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 16px 36px;
+  border-radius: var(--radius-xl);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--mauve);
+  color: var(--blanc);
+  box-shadow: 0 4px 20px rgba(123,94,167,0.35);
+}
+.btn-primary:hover {
+  background: var(--mauve-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(92,61,143,0.45);
+}
+.btn-or {
+  background: linear-gradient(135deg, var(--or), var(--or-light));
+  color: var(--noir);
+  box-shadow: 0 4px 20px rgba(201,168,76,0.35);
+}
+.btn-or:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(201,168,76,0.45);
+}
+.btn-outline-blanc {
+  background: transparent;
+  color: var(--blanc);
+  border: 1.5px solid rgba(255,255,255,0.55);
+}
+.btn-outline-blanc:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: var(--blanc);
+  transform: translateY(-2px);
+}
+
+/* ============================================================
+   ANIMATIONS
+============================================================ */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeLeft {
+  from { opacity: 0; transform: translateX(32px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes iconPulse {
+  0%,100% { transform: scale(1); opacity: 1; }
+  50%      { transform: scale(1.2); opacity: 0.7; }
+}
+@keyframes iconShake {
+  0%,100% { transform: rotate(0deg); }
+  20%     { transform: rotate(-12deg); }
+  40%     { transform: rotate(10deg); }
+  60%     { transform: rotate(-8deg); }
+  80%     { transform: rotate(6deg); }
+}
+@keyframes iconBounce {
+  0%,100% { transform: translateY(0); }
+  50%     { transform: translateY(-5px); }
+}
+@keyframes iconSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes iconSwing {
+  0%,100% { transform: rotate(-8deg); }
+  50%     { transform: rotate(8deg); }
+}
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+@keyframes pulse-ring {
+  0%   { transform: scale(1); opacity: 0.5; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+/* Icon helpers */
+.icon-xs  { width: 16px; height: 16px; font-size: 16px; }
+.icon-sm  { width: 22px; height: 22px; font-size: 22px; }
+.icon-md  { width: 30px; height: 30px; font-size: 30px; }
+.icon-lg  { width: 36px; height: 36px; font-size: 36px; }
+.icon-shake  { animation: iconShake 2.5s ease-in-out infinite; }
+.icon-bounce-y { animation: iconBounce 1.8s ease-in-out infinite; }
+.icon-spin   { animation: iconSpin 6s linear infinite; }
+.icon-swing  { animation: iconSwing 2s ease-in-out infinite; }
+.icon-pulse  { animation: iconPulse 1.8s ease-in-out infinite; }
+.icon-or     { color: var(--or) !important; }
+.icon-mauve  { color: var(--mauve) !important; }
+
+/* Scroll reveal */
+.reveal, .reveal-left, .reveal-right {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal-left  { transform: translateX(-32px); }
+.reveal-right { transform: translateX(32px); }
+.reveal.visible, .reveal-left.visible, .reveal-right.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ============================================================
+   PAGE HERO – CONTACT
+============================================================ */
+.contact-hero {
+  position: relative;
+  min-height: 52vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--noir);
+}
+.contact-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('/wp-content/uploads/2026/05/Yvenie1.jpg');
+  background-size: cover;
+  background-position: top 40%;
+  will-change: transform;
+}
+.contact-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    rgba(60,30,100,0.90) 0%,
+    rgba(14,14,14,0.85) 55%,
+    rgba(14,14,14,0.70) 100%
+  );
+  z-index: 1;
+}
+.contact-hero-pattern {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(ellipse at 70% 50%, rgba(123,94,167,0.22) 0%, transparent 55%),
+    radial-gradient(ellipse at 20% 80%, rgba(201,168,76,0.10) 0%, transparent 45%);
+  z-index: 2;
+  pointer-events: none;
+}
+/* Decorative lines */
+.contact-hero-lines {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+.contact-hero-lines::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 30%;
+  width: 1px; height: 100%;
+  background: linear-gradient(180deg, transparent, rgba(201,168,76,0.15), transparent);
+}
+.contact-hero-lines::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 65%;
+  width: 1px; height: 100%;
+  background: linear-gradient(180deg, transparent, rgba(123,94,167,0.12), transparent);
+}
+.contact-hero .container {
+  position: relative;
+  z-index: 3;
+  padding-top: 100px;
+  padding-bottom: 80px;
+}
+.contact-hero-inner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 60px;
+}
+.contact-hero-text { max-width: 600px; }
+.contact-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(201,168,76,0.14);
+  border: 1px solid rgba(201,168,76,0.30);
+  border-radius: var(--radius-xl);
+  padding: 8px 20px;
+  margin-bottom: 28px;
+  animation: fadeUp 0.8s ease both;
+}
+.contact-hero-eyebrow span {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--or-light);
+}
+.contact-hero h1 {
+  font-family: var(--font-titre);
+  font-size: clamp(36px, 4vw, 56px);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--blanc);
+  margin-bottom: 20px;
+  animation: fadeUp 0.9s 0.1s ease both;
+}
+.contact-hero h1 em {
+  font-style: italic;
+  color: var(--or-light);
+  display: block;
+}
+.contact-hero-sub {
+  font-size: 17px;
+  line-height: 1.8;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 0;
+  animation: fadeUp 0.9s 0.25s ease both;
+  max-width: 520px;
+}
+/* Quick contact pills on hero */
+.contact-hero-pills {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: fadeLeft 1s 0.3s ease both;
+  flex-shrink: 0;
+}
+.contact-pill {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(255,255,255,0.07);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: var(--radius-md);
+  padding: 14px 20px;
+  min-width: 260px;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+  color: inherit;
+}
+.contact-pill:hover {
+  background: rgba(123,94,167,0.25);
+  border-color: rgba(123,94,167,0.4);
+  transform: translateX(-4px);
+}
+.contact-pill-icon {
+  width: 44px; height: 44px;
+  background: rgba(201,168,76,0.18);
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.3s;
+}
+.contact-pill:hover .contact-pill-icon {
+  background: rgba(201,168,76,0.30);
+}
+.contact-pill-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+.contact-pill-value {
+  font-size: 15px;
+  color: rgba(255,255,255,0.9);
+  font-weight: 500;
+}
+/* Breadcrumb */
+.contact-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  animation: fadeUp 0.7s ease both;
+}
+.contact-breadcrumb a { color: rgba(255,255,255,0.55); transition: color 0.2s; }
+.contact-breadcrumb a:hover { color: var(--or-light); }
+.contact-breadcrumb .sep { color: rgba(255,255,255,0.2); }
+.contact-breadcrumb .current { color: var(--or-light); }
+
+/* Scroll indicator */
+.hero-scroll-indicator {
+  position: absolute;
+  bottom: 28px; left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  z-index: 3;
+  opacity: 0.5;
+  animation: fadeUp 1s 0.8s ease both;
+}
+.scroll-mouse {
+  width: 22px; height: 34px;
+  border: 1.5px solid rgba(255,255,255,0.45);
+  border-radius: 12px;
+  position: relative;
+}
+.scroll-mouse::after {
+  content: '';
+  position: absolute;
+  top: 5px; left: 50%;
+  transform: translateX(-50%);
+  width: 3px; height: 6px;
+  background: rgba(255,255,255,0.7);
+  border-radius: 2px;
+  animation: iconBounce 1.5s ease-in-out infinite;
+}
+
+/* ============================================================
+   SECTION CONTACT PRINCIPALE
+============================================================ */
+.contact-main { background: var(--blanc-off); }
+.contact-main-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 0;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+/* ---- Colonne gauche (infos) ---- */
+.contact-info-col {
+  padding: 72px 60px;
+  position: relative;
+  overflow: hidden;
+  background: var(--mauve-deep);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.contact-info-col::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('/wp-content/uploads/2026/05/Yvenie5.jpg');
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+.contact-info-col::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    150deg,
+    rgba(0,0,0,0.60) 0%,
+    rgba(92,61,143,0.88) 100%
+  );
+  z-index: 1;
+}
+.contact-info-col > * { position: relative; z-index: 2; }
+
+/* Eyebrow */
+.contact-info-col .label-eyebrow {
+  color: var(--or-light);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.contact-info-col .titre-h2 {
+  color: var(--blanc);
+  font-size: clamp(28px, 3vw, 38px);
+  margin-bottom: 12px;
+}
+.contact-info-col .titre-h2 em { color: var(--or-light); }
+.contact-info-intro {
+  font-size: 15px;
+  color: rgba(255,255,255,0.60);
+  line-height: 1.78;
+  margin-bottom: 40px;
+}
+
+/* Info items */
+.info-items { display: flex; flex-direction: column; gap: 0; }
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  transition: padding-left var(--transition-fast);
+}
+.info-item:last-child { border-bottom: none; }
+.info-item:hover { padding-left: 6px; }
+.info-icon {
+  width: 52px; height: 52px;
+  background: rgba(123,94,167,0.22);
+  border-radius: var(--radius-md);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.3s;
+}
+.info-item:hover .info-icon {
+  background: rgba(201,168,76,0.22);
+  transform: rotate(-6deg) scale(1.08);
+}
+.info-item:hover .info-icon iconify-icon { color: var(--or-light) !important; }
+.info-text-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.30);
+  font-weight: 600;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.info-text-value {
+  font-size: 16px;
+  color: rgba(255,255,255,0.88);
+  font-weight: 400;
+  line-height: 1.5;
+  transition: color 0.2s;
+}
+.info-text-value a {
+  color: rgba(255,255,255,0.88);
+  transition: color 0.2s;
+}
+.info-text-value a:hover { color: var(--or-light); }
+
+/* Disponibilité badge */
+.dispo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(74,222,128,0.12);
+  border: 1px solid rgba(74,222,128,0.25);
+  border-radius: var(--radius-xl);
+  padding: 6px 14px;
+  margin-top: 8px;
+}
+.dispo-dot {
+  width: 8px; height: 8px;
+  background: #4ade80;
+  border-radius: 50%;
+  position: relative;
+  animation: iconPulse 1.5s ease-in-out infinite;
+}
+.dispo-badge span { font-size: 12px; color: rgba(255,255,255,0.65); font-weight: 500; }
+
+/* Régions */
+.contact-regions-block {
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+.regions-title-small {
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.30);
+  margin-bottom: 16px;
+  font-weight: 600;
+  display: flex; align-items: center; gap: 8px;
+}
+.regions-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.region-pill {
+  padding: 5px 13px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: var(--radius-xl);
+  font-size: 11px;
+  color: rgba(255,255,255,0.50);
+  transition: all var(--transition-fast);
+}
+.region-pill:hover {
+  background: rgba(123,94,167,0.22);
+  border-color: var(--mauve-light);
+  color: var(--mauve-light);
+}
+
+/* Slogan bas */
+.contact-slogan-block {
+  margin-top: 36px;
+  padding: 24px 28px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(201,168,76,0.20);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--or);
+}
+.contact-slogan-block p {
+  font-family: var(--font-titre);
+  font-size: 19px;
+  font-style: italic;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.5;
+}
+.contact-slogan-block strong {
+  display: block;
+  font-family: var(--font-corps);
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--or);
+  margin-top: 10px;
+}
+
+/* ---- Colonne droite (formulaire) ---- */
+.contact-form-col {
+  background: var(--blanc);
+  padding: 72px 60px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* En-tête formulaire */
+.form-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 8px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(123,94,167,0.10);
+}
+.form-header-icon {
+  width: 56px; height: 56px;
+  background: var(--mauve-pale);
+  border-radius: var(--radius-md);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.form-header h2 {
+  font-family: var(--font-titre);
+  font-size: clamp(24px, 2.5vw, 30px);
+  font-weight: 500;
+  color: var(--noir);
+  margin: 0 0 6px;
+  line-height: 1.2;
+}
+.form-header p {
+  font-size: 14px;
+  color: var(--gris-mid);
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* Badge réponse rapide */
+.reponse-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--mauve-pale);
+  border-radius: var(--radius-xl);
+  padding: 8px 18px;
+  margin: 22px 0;
+  font-size: 13px;
+  color: var(--mauve-deep);
+  font-weight: 500;
+  width: fit-content;
+}
+.reponse-badge iconify-icon { color: var(--mauve); }
+
+/* Intro strip */
+.form-intro-strip {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: linear-gradient(135deg, var(--mauve-pale), var(--or-pale));
+  border: 1px solid rgba(123,94,167,0.13);
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+  margin-bottom: 32px;
+}
+.form-intro-strip iconify-icon { flex-shrink: 0; margin-top: 2px; }
+.form-intro-strip p { font-size: 13px; color: var(--gris-mid); line-height: 1.6; margin: 0; }
+.form-intro-strip strong {
+  color: var(--mauve-deep);
+  font-size: 14px;
+  display: block;
+  margin-bottom: 3px;
+}
+
+/* Forminator shortcode wrapper */
+.forminator-wrap {
+  position: relative;
+  flex: 1;
+}
+
+/* ============================================================
+   RESPONSIVE — TABLETTE (≤ 1100px)
+============================================================ */
+@media (max-width: 1100px) {
+  /* Contact principal : empiler les colonnes */
+  .contact-main-inner {
+    grid-template-columns: 1fr;
+    border-radius: var(--radius-lg);
+  }
+  .contact-info-col  { padding: 56px 48px; }
+  .contact-form-col  { padding: 56px 48px; }
+
+  /* Horaires + Régions : une seule colonne */
+  .horaires-regions-inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  /* 3 façons : 1 colonne centrée */
+  .facon-joindre-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Régions : 2 colonnes */
+  .regions-map-grid { grid-template-columns: repeat(2, 1fr); }
+
+  /* Hero pills : côte à côte */
+  .contact-hero-inner  { flex-direction: column; align-items: flex-start; gap: 40px; }
+  .contact-hero-pills  { flex-direction: row; flex-wrap: wrap; width: 100%; }
+  .contact-pill        { flex: 1 1 240px; min-width: 0; }
+}
+
+/* ============================================================
+   RESPONSIVE — MOBILE LARGE (≤ 768px)
+============================================================ */
+@media (max-width: 768px) {
+  :root { --section-pad: 64px; }
+  .container { padding: 0 20px; }
+
+  /* Hero */
+  .contact-hero { min-height: auto; }
+  .contact-hero .container {
+    padding-top: 72px;
+    padding-bottom: 56px;
+  }
+  .contact-hero-inner  { flex-direction: column; gap: 32px; }
+  .contact-hero h1     { font-size: clamp(30px, 8vw, 44px); }
+  .contact-hero-sub    { font-size: 15px; }
+  .contact-hero-eyebrow { padding: 7px 16px; }
+  .contact-hero-pills  { flex-direction: column; width: 100%; }
+  .contact-pill        { min-width: 0; width: 100%; }
+  .hero-scroll-indicator { display: none; }
+
+  /* Contact principal */
+  .contact-main-inner  { border-radius: var(--radius-md); }
+  .contact-info-col    { padding: 44px 28px; }
+  .contact-form-col    { padding: 44px 28px; }
+
+  /* En-tête formulaire : empiler icône + texte */
+  .form-header         { flex-direction: column; gap: 12px; }
+  .form-intro-strip    { flex-direction: column; gap: 10px; }
+
+  /* Infos items */
+  .info-item           { gap: 14px; }
+  .info-icon           { width: 44px; height: 44px; }
+  .info-text-value     { font-size: 14px; }
+  .info-text-value a   { word-break: break-all; }
+
+  /* Régions tags */
+  .contact-regions-block { margin-top: 24px; padding-top: 20px; }
+
+  /* 3 façons */
+  .facon-joindre-grid  { grid-template-columns: 1fr; max-width: 100%; }
+  .facon-card          { padding: 36px 28px; }
+
+  /* Horaires */
+  .horaires-card       { padding: 36px 28px; }
+  .horaire-row         { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .horaire-heure       { font-size: 17px; }
+
+  /* Régions map */
+  .regions-map-grid    { grid-template-columns: 1fr; }
+
+  /* CTA slogan */
+  .cta-slogan-contact h2 { font-size: clamp(26px, 7vw, 44px); }
+  .cta-slogan-contact p  { font-size: 15px; }
+  .cta-btns { flex-direction: column; align-items: center; }
+  .cta-btns .btn       { width: 100%; max-width: 320px; justify-content: center; }
+
+  /* Titres */
+  .titre-h2            { font-size: clamp(26px, 6vw, 38px); }
+  .texte-lead          { font-size: 16px; }
+
+  /* Boutons */
+  .btn                 { padding: 14px 28px; font-size: 13px; }
+}
+
+/* ============================================================
+   RESPONSIVE — MOBILE PETIT (≤ 480px)
+============================================================ */
+@media (max-width: 480px) {
+  :root { --section-pad: 52px; }
+  .container           { padding: 0 16px; }
+
+  .contact-info-col    { padding: 36px 20px; }
+  .contact-form-col    { padding: 36px 20px; }
+  .horaires-card       { padding: 32px 22px; }
+  .facon-card          { padding: 32px 22px; }
+
+  /* Hero */
+  .contact-hero .container { padding-top: 60px; padding-bottom: 44px; }
+  .contact-hero h1          { font-size: clamp(28px, 9vw, 38px); }
+
+  /* Info items plus compacts */
+  .info-icon           { width: 40px; height: 40px; }
+  .info-icon iconify-icon { font-size: 22px !important; }
+  .info-text-value     { font-size: 13px; }
+
+  /* Pill courriel : casser le long email */
+  .contact-pill-value  { font-size: 13px; word-break: break-all; }
+
+  /* Badge réponse */
+  .reponse-badge       { font-size: 12px; padding: 7px 14px; }
+  .form-intro-strip    { padding: 14px 16px; }
+
+  /* Slogan block */
+  .contact-slogan-block { padding: 18px 20px; }
+  .contact-slogan-block p { font-size: 16px; }
+
+  /* Regions tags plus petits */
+  .region-pill         { font-size: 10px; padding: 4px 10px; }
+
+  /* Facon link */
+  .facon-link          { font-size: 12px; padding: 10px 22px; }
+
+  /* Horaire row */
+  .horaire-jour        { font-size: 13px; }
+
+  /* Region card */
+  .region-card         { padding: 13px 16px; }
+  .region-card-name    { font-size: 13px; }
+
+  /* Dispo badge */
+  .dispo-badge         { padding: 5px 12px; }
+  .dispo-badge span    { font-size: 11px; }
+
+  /* CTA btns full width */
+  .cta-btns .btn       { max-width: 100%; width: 100%; }
+}
+
+/* Désactiver parallaxe sur mobile (performance) */
+@media (max-width: 768px) {
+  .contact-hero-bg { background-attachment: scroll !important; }
+  .cta-slogan-contact::after { background-attachment: scroll !important; }
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- ============================================================
+     HERO CONTACT
+============================================================ -->
+<section class="contact-hero" aria-label="Entête page contact" role="banner">
+  <div class="contact-hero-bg" id="heroBg" aria-hidden="true"></div>
+  <div class="contact-hero-overlay" aria-hidden="true"></div>
+  <div class="contact-hero-pattern"  aria-hidden="true"></div>
+  <div class="contact-hero-lines"    aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="contact-hero-inner">
+      <div class="contact-hero-text">
+        <!-- Breadcrumb -->
+        <nav class="contact-breadcrumb" aria-label="Fil d'Ariane">
+          <a href="/">Accueil</a>
+          <span class="sep" aria-hidden="true">›</span>
+          <span class="current">Contact</span>
+        </nav>
+
+        <!-- Eyebrow -->
+        <div class="contact-hero-eyebrow">
+          <iconify-icon icon="solar:chat-round-dots-bold-duotone" class="icon-sm" style="color:var(--or-light);"></iconify-icon>
+          <span>Discutons de votre projet</span>
+        </div>
+
+        <h1>
+          Contactez-moi<br>
+          Je suis là pour vous.
+        </h1>
+        <p class="contact-hero-sub">
+          Que vous souhaitiez acheter, vendre ou simplement obtenir des conseils immobiliers à Montréal, je vous réponds rapidement avec transparence et dévouement.
+        </p>
+      </div>
+
+      <!-- Pillules de contact rapide -->
+      <div class="contact-hero-pills" aria-label="Coordonnées rapides">
+        <a href="tel:+15145717582" class="contact-pill" aria-label="Téléphone">
+          <div class="contact-pill-icon">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-md icon-shake" style="color:var(--or-light);"></iconify-icon>
+          </div>
+          <div>
+            <div class="contact-pill-label">Téléphone direct</div>
+            <div class="contact-pill-value">514 571-7582</div>
+          </div>
+        </a>
+        <a href="mailto:y-jean-baptiste@hotmail.com" class="contact-pill" aria-label="Courriel">
+          <div class="contact-pill-icon">
+            <iconify-icon icon="solar:letter-bold-duotone" class="icon-md icon-bounce-y" style="color:var(--or-light);"></iconify-icon>
+          </div>
+          <div>
+            <div class="contact-pill-label">Courriel</div>
+            <div class="contact-pill-value">y-jean-baptiste@hotmail.com</div>
+          </div>
+        </a>
+        <div class="contact-pill">
+          <div class="contact-pill-icon">
+            <iconify-icon icon="solar:clock-circle-bold-duotone" class="icon-md icon-spin" style="color:var(--or-light);"></iconify-icon>
+          </div>
+          <div>
+            <div class="contact-pill-label">Disponibilité</div>
+            <div class="contact-pill-value">Tous les jours · 8h–20h</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION CONTACT PRINCIPALE (Infos + Formulaire)
+============================================================ -->
+<main id="main-content" role="main">
+<section class="contact-main section-pad" id="formulaire-contact" aria-labelledby="contact-form-titre">
+  <div class="container">
+    <div class="contact-main-inner reveal">
+
+      <!-- COLONNE GAUCHE : Informations -->
+      <div class="contact-info-col">
+        <span class="label-eyebrow">
+          <iconify-icon icon="material-symbols-light:contact-phone-outline-rounded" class="icon-sm icon-shake icon-or"></iconify-icon>
+          &nbsp;Coordonnées
+        </span>
+        <h2 class="titre-h2" id="contact-info-titre">
+          <em>Parlons de votre</em><br>projet immobilier
+        </h2>
+        <p class="contact-info-intro">
+          Je suis disponible tous les jours pour répondre à vos questions et vous accompagner dans votre démarche, en toute transparence et dévouement.
+        </p>
+
+        <div class="info-items">
+          <!-- Téléphone -->
+          <div class="info-item">
+            <div class="info-icon">
+              <iconify-icon icon="material-symbols-light:phone-in-talk-outline-rounded" class="icon-lg icon-shake" style="color:var(--or);"></iconify-icon>
+            </div>
+            <div>
+              <div class="info-text-label">
+                <iconify-icon icon="material-symbols-light:phone-outline-rounded" class="icon-xs" style="color:var(--or);"></iconify-icon>
+                Téléphone direct
+              </div>
+              <div class="info-text-value">
+                <a href="tel:+15145717582">+1 (514) 571-7582</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Courriel -->
+          <div class="info-item">
+            <div class="info-icon">
+              <iconify-icon icon="material-symbols-light:mail-outline-rounded" class="icon-lg icon-bounce-y" style="color:var(--or);"></iconify-icon>
+            </div>
+            <div>
+              <div class="info-text-label">
+                <iconify-icon icon="material-symbols-light:alternate-email-rounded" class="icon-xs" style="color:var(--or);"></iconify-icon>
+                Courriel
+              </div>
+              <div class="info-text-value">
+                <a href="mailto:y-jean-baptiste@hotmail.com">y-jean-baptiste@hotmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Adresse -->
+          <div class="info-item">
+            <div class="info-icon">
+              <iconify-icon icon="material-symbols-light:location-on-outline-rounded" class="icon-lg icon-swing" style="color:var(--or);"></iconify-icon>
+            </div>
+            <div>
+              <div class="info-text-label">
+                <iconify-icon icon="material-symbols-light:map-outline-rounded" class="icon-xs" style="color:var(--or);"></iconify-icon>
+                Adresse
+              </div>
+              <div class="info-text-value">
+                478 Rue des Gaillardes<br>Rive-Sud de Montréal, QC
+              </div>
+            </div>
+          </div>
+
+          <!-- Horaires -->
+          <div class="info-item">
+            <div class="info-icon">
+              <iconify-icon icon="material-symbols-light:schedule-outline-rounded" class="icon-lg icon-spin" style="color:var(--or);"></iconify-icon>
+            </div>
+            <div>
+              <div class="info-text-label">
+                <iconify-icon icon="material-symbols-light:calendar-today-outline-rounded" class="icon-xs" style="color:var(--or);"></iconify-icon>
+                Disponibilité
+              </div>
+              <div class="info-text-value">
+                Tous les jours · 8h00 à 20h00
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- COLONNE DROITE : Formulaire Forminator -->
+      <div class="contact-form-col">
+        <!-- En-tête formulaire -->
+        <div class="form-header">
+          <div class="form-header-icon">
+            <iconify-icon icon="material-symbols-light:chat-outline-rounded" class="icon-lg icon-mauve icon-bounce-y"></iconify-icon>
+          </div>
+          <div>
+            <h2 id="contact-form-titre">Envoyez-moi un message</h2>
+            <p>Décrivez votre projet immobilier et je vous reviens rapidement. Vos informations restent strictement confidentielles.</p>
+          </div>
+        </div>
+
+        <!-- Badge réponse rapide -->
+        <div class="reponse-badge">
+          <iconify-icon icon="material-symbols-light:timer-outline-rounded" class="icon-sm icon-spin"></iconify-icon>
+          Réponse habituelle en moins de 2h
+        </div>
+
+        <!-- Formulaire Forminator -->
+        <div class="forminator-wrap">
+          <?php echo do_shortcode('[forminator_form id="97"]'); ?>
+        </div>
+      </div>
+
+    </div><!-- /contact-main-inner -->
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     JAVASCRIPT
+============================================================ -->
+<script>
+/* ---- Scroll reveal ---- */
+function initReveal() {
+  const els = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+  const io  = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(el => { if (!el.classList.contains('visible')) io.observe(el); });
+}
+window.addEventListener('load', () => { setTimeout(initReveal, 80); });
+
+/* ---- Parallax héro léger ---- */
+(function () {
+  const bg = document.getElementById('heroBg');
+  if (!bg || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY * 0.25;
+    bg.style.transform = `translateY(${y}px)`;
+  }, { passive: true });
+})();
+
+/* ---- Mobile nav ---- */
+
+
+/* ---- Smooth scroll pour ancres internes ---- */
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    const target = document.querySelector(this.getAttribute('href'));
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+
+/* ---- Dispo badge : afficher "disponible maintenant" ou non ---- */
+(function () {
+  const badges = document.querySelectorAll('.dispo-badge span');
+  const now = new Date();
+  const h = now.getHours();
+  const open = h >= 8 && h < 20;
+  badges.forEach(b => {
+    b.textContent = open ? 'Disponible maintenant' : 'Répond dès 8h demain';
+  });
+  document.querySelectorAll('.dispo-dot').forEach(d => {
+    d.style.background = open ? '#4ade80' : '#f97316';
+  });
+})();
+</script>
+
+</body>
+</html>

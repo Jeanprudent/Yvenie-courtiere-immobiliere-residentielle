@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services Immobiliers – Courtière Rive-Sud de Montréal | Yvenie Jean Baptiste</title>
+<meta name="description" content="Découvrez tous les services de courtage immobilier d'Yvenie Jean Baptiste : achat, vente, accompagnement stratégique, négociation et sécurisation des transactions sur la Rive-Sud de Montréal.">
+<meta name="keywords" content="services courtière immobilière Rive-Sud, achat maison Longueuil, vente condo Brossard, courtier immobilier Sainte-Julie, accompagnement immobilier Rive-Sud, négociation immobilière Montréal">
+<meta property="og:title" content="Services Immobiliers – Yvenie Jean Baptiste | Courtière Rive-Sud de Montréal">
+<meta property="og:description" content="Achat, vente, accompagnement stratégique et négociation : tous les services d'une courtière dédiée à votre réussite immobilière sur la Rive-Sud de Montréal.">
+<meta property="og:type" content="website">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Iconify -->
+<script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js"></script>
+
+<style>
+/* ============================================================
+   YVB – PAGE SERVICES
+   Tous les sélecteurs sont scopés sous .yvb-page-services
+   pour éviter tout conflit avec WordPress / thèmes / plugins.
+============================================================ */
+
+.yvb-page-services {
+  --yvb-mauve:        #7B5EA7;
+  --yvb-mauve-deep:   #5C3D8F;
+  --yvb-mauve-light:  #A68CC4;
+  --yvb-mauve-pale:   #F2EDF8;
+  --yvb-or:           #C9A84C;
+  --yvb-or-light:     #E2C97A;
+  --yvb-or-pale:      #FBF5E6;
+  --yvb-noir:         #0E0E0E;
+  --yvb-noir-soft:    #1A1A1A;
+  --yvb-gris:         #2E2E2E;
+  --yvb-gris-mid:     #6B6B6B;
+  --yvb-gris-light:   #F5F3F7;
+  --yvb-blanc:        #FFFFFF;
+  --yvb-blanc-off:    #FAFAF8;
+  --yvb-font-titre:   'Cormorant Garamond', Georgia, serif;
+  --yvb-font-corps:   'Jost', system-ui, sans-serif;
+  --yvb-radius-sm:    6px;
+  --yvb-radius-md:    12px;
+  --yvb-radius-lg:    20px;
+  --yvb-radius-xl:    32px;
+  --yvb-shadow-sm:    0 2px 12px rgba(123,94,167,0.10);
+  --yvb-shadow-md:    0 8px 32px rgba(123,94,167,0.16);
+  --yvb-shadow-lg:    0 20px 60px rgba(0,0,0,0.14);
+  --yvb-transition:   0.35s cubic-bezier(0.4,0,0.2,1);
+  --yvb-transition-f: 0.2s ease;
+  --yvb-max-w:        1200px;
+  --yvb-section-pad:  100px;
+  /* Top de la nav sticky : offset header WP, calculé par JS */
+  --yvb-nav-top:      0px;
+  /* Top du sticky légal : header WP + nav services, calculé par JS */
+  --yvb-legal-sticky-top: 80px;
+
+  font-family: var(--yvb-font-corps);
+  color: var(--yvb-gris);
+  background: var(--yvb-blanc);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  /* PAS de overflow:hidden ici — cela casserait position:sticky sur les enfants */
+  box-sizing: border-box;
+}
+
+.yvb-page-services *,
+.yvb-page-services *::before,
+.yvb-page-services *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.yvb-page-services img { max-width: 100%; display: block; }
+.yvb-page-services a   { text-decoration: none; color: inherit; }
+.yvb-page-services ul  { list-style: none; }
+
+/* ---- Conteneur ---- */
+.yvb-page-services .yvb-wrap {
+  max-width: var(--yvb-max-w);
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.yvb-page-services .yvb-sp    { padding: var(--yvb-section-pad) 0; }
+.yvb-page-services .yvb-sp-sm { padding: 60px 0; }
+
+/* ---- Typographie ---- */
+.yvb-page-services .yvb-eyebrow {
+  font-family: var(--yvb-font-corps);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--yvb-or);
+  margin-bottom: 16px;
+  display: block;
+}
+.yvb-page-services .yvb-divider {
+  width: 48px; height: 2px;
+  background: linear-gradient(90deg, var(--yvb-or), var(--yvb-or-light));
+  margin: 20px 0 32px;
+  border-radius: 2px;
+}
+
+/* ---- Boutons ---- */
+.yvb-page-services .yvb-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--yvb-font-corps);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 15px 32px;
+  border-radius: var(--yvb-radius-xl);
+  border: none;
+  cursor: pointer;
+  transition: all var(--yvb-transition);
+  white-space: nowrap;
+  text-decoration: none;
+  line-height: 1;
+}
+.yvb-page-services .yvb-btn-primary {
+  background: var(--yvb-mauve);
+  color: var(--yvb-blanc);
+  box-shadow: 0 4px 20px rgba(123,94,167,0.35);
+}
+.yvb-page-services .yvb-btn-primary:hover {
+  background: var(--yvb-mauve-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(92,61,143,0.45);
+  color: var(--yvb-blanc);
+}
+.yvb-page-services .yvb-btn-or {
+  background: linear-gradient(135deg, var(--yvb-or), var(--yvb-or-light));
+  color: var(--yvb-noir);
+  box-shadow: 0 4px 20px rgba(201,168,76,0.35);
+}
+.yvb-page-services .yvb-btn-or:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(201,168,76,0.45);
+  color: var(--yvb-noir);
+}
+.yvb-page-services .yvb-btn-outline-mauve {
+  background: transparent;
+  color: var(--yvb-mauve);
+  border: 1.5px solid var(--yvb-mauve);
+}
+.yvb-page-services .yvb-btn-outline-mauve:hover {
+  background: var(--yvb-mauve);
+  color: var(--yvb-blanc);
+  transform: translateY(-2px);
+}
+.yvb-page-services .yvb-btn-outline-blanc {
+  background: transparent;
+  color: var(--yvb-blanc);
+  border: 1.5px solid rgba(255,255,255,0.55);
+}
+.yvb-page-services .yvb-btn-outline-blanc:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: var(--yvb-blanc);
+  transform: translateY(-2px);
+  color: var(--yvb-blanc);
+}
+.yvb-page-services .yvb-btn iconify-icon { transition: transform 0.25s ease; }
+.yvb-page-services .yvb-btn:hover iconify-icon { transform: translateX(3px) scale(1.15); }
+
+/* ---- Animations reveal ---- */
+.yvb-page-services .yvb-reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.yvb-page-services .yvb-reveal-l {
+  opacity: 0;
+  transform: translateX(-32px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.yvb-page-services .yvb-reveal-r {
+  opacity: 0;
+  transform: translateX(32px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.yvb-page-services .yvb-reveal.yvb-visible,
+.yvb-page-services .yvb-reveal-l.yvb-visible,
+.yvb-page-services .yvb-reveal-r.yvb-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---- Iconify ---- */
+.yvb-page-services iconify-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  line-height: 1;
+  transition: transform 0.3s cubic-bezier(0.4,0,0.2,1), color 0.3s ease;
+}
+
+@keyframes yvbIconPulse  { 0%,100%{transform:scale(1)}   50%{transform:scale(1.18)} }
+@keyframes yvbIconBounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
+@keyframes yvbIconSwing  { 0%,100%{transform:rotate(0deg)} 25%{transform:rotate(-12deg)} 75%{transform:rotate(12deg)} }
+@keyframes yvbIconSpin   { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+@keyframes yvbIconShake  { 0%,100%{transform:rotate(0deg)} 20%{transform:rotate(-15deg)} 40%{transform:rotate(12deg)} 60%{transform:rotate(-10deg)} 80%{transform:rotate(8deg)} }
+@keyframes yvbIconGlow   { 0%,100%{filter:drop-shadow(0 0 0px currentColor)} 50%{filter:drop-shadow(0 0 6px currentColor)} }
+@keyframes yvbFadeUp     { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:none} }
+
+.yvb-page-services .yvb-icon-pulse    { animation: yvbIconPulse  1.8s ease-in-out infinite; }
+.yvb-page-services .yvb-icon-bounce-y { animation: yvbIconBounce 1.5s ease-in-out infinite; }
+.yvb-page-services .yvb-icon-swing    { animation: yvbIconSwing  2s   ease-in-out infinite; }
+.yvb-page-services .yvb-icon-spin     { animation: yvbIconSpin   8s   linear     infinite; }
+.yvb-page-services .yvb-icon-shake    { animation: yvbIconShake  2.5s ease-in-out infinite; }
+.yvb-page-services .yvb-icon-glow     { animation: yvbIconGlow   2s   ease-in-out infinite; }
+
+.yvb-page-services .yvb-icon-xs    { font-size:14px; width:14px; height:14px; }
+.yvb-page-services .yvb-icon-sm    { font-size:18px; width:18px; height:18px; }
+.yvb-page-services .yvb-icon-md    { font-size:24px; width:24px; height:24px; }
+.yvb-page-services .yvb-icon-lg    { font-size:32px; width:32px; height:32px; }
+.yvb-page-services .yvb-icon-xl    { font-size:48px; width:48px; height:48px; }
+.yvb-page-services .yvb-icon-or    { color: var(--yvb-or); }
+.yvb-page-services .yvb-icon-mauve { color: var(--yvb-mauve); }
+.yvb-page-services .yvb-icon-white { color: var(--yvb-blanc); }
+
+/* ============================================================
+   HERO
+============================================================ */
+.yvb-page-services .yvb-hero {
+  position: relative;
+  min-height: 58vh;
+  display: flex;
+  align-items: flex-end;
+  /* overflow:hidden uniquement sur le hero, pas sur le wrapper global */
+  overflow: hidden;
+  background: var(--yvb-noir);
+  padding-bottom: 72px;
+}
+.yvb-page-services .yvb-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1800&q=80');
+  background-size: cover;
+  background-position: center 40%;
+  z-index: 0;
+}
+.yvb-page-services .yvb-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(125deg, rgba(14,14,14,0.88) 0%, rgba(92,61,143,0.70) 55%, rgba(14,14,14,0.75) 100%);
+  z-index: 1;
+}
+.yvb-page-services .yvb-hero-radial {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 80% 60%, rgba(123,94,167,0.22) 0%, transparent 55%);
+  z-index: 2;
+  pointer-events: none;
+}
+.yvb-page-services .yvb-hero-content {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  padding-top:50px;
+}
+.yvb-page-services .yvb-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 28px;
+  letter-spacing: 0.5px;
+}
+.yvb-page-services .yvb-breadcrumb a { color: rgba(255,255,255,0.4); transition: color var(--yvb-transition-f); }
+.yvb-page-services .yvb-breadcrumb a:hover { color: var(--yvb-or); }
+.yvb-page-services .yvb-hero-h1 {
+  font-family: var(--yvb-font-titre);
+  font-size: clamp(38px, 5.5vw, 70px);
+  font-weight: 400;
+  color: var(--yvb-blanc);
+  line-height: 1.05;
+  margin-bottom: 22px;
+  animation: yvbFadeUp 0.9s ease both;
+}
+.yvb-page-services .yvb-hero-h1 em {
+  font-style: italic;
+  color: var(--yvb-or-light);
+  display: block;
+}
+.yvb-page-services .yvb-hero-desc {
+  font-size: 18px;
+  color: rgba(255,255,255,0.65);
+  max-width: 600px;
+  line-height: 1.8;
+  animation: yvbFadeUp 0.9s 0.15s ease both;
+  margin-bottom: 36px;
+}
+.yvb-page-services .yvb-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  animation: yvbFadeUp 0.9s 0.25s ease both;
+}
+.yvb-page-services .yvb-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 16px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: var(--yvb-radius-xl);
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 0.5px;
+  backdrop-filter: blur(4px);
+}
+.yvb-page-services .yvb-hero-pill iconify-icon { color: var(--yvb-or); }
+
+/* ============================================================
+   NAV SERVICES – STICKY NATIF CSS
+   ─────────────────────────────────────────────────────────────
+   Principe : position:sticky colle la barre dès qu'elle
+   atteint le top calculé (offset header WP), et la relâche
+   automatiquement quand on remonte au-dessus de son origine.
+   Aucun JS de toggle de classe nécessaire — CSS suffit.
+   Condition : aucun ancêtre ne doit avoir overflow:hidden/auto.
+============================================================ */
+.yvb-page-services .yvb-snav {
+  position: sticky;
+  top: 90px; /*var(--yvb-nav-top); mis à jour par JS selon header WP */
+  z-index: 200;
+  background: var(--yvb-blanc);
+  border-bottom: 1px solid rgba(123,94,167,0.1);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  /* Pas de width/left/right forcés — reste dans le flux normal */
+}
+.yvb-page-services .yvb-snav-inner {
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.yvb-page-services .yvb-snav-inner::-webkit-scrollbar { display: none; }
+.yvb-page-services .yvb-snav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 24px;
+  font-family: var(--yvb-font-corps);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--yvb-gris-mid);
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: all var(--yvb-transition-f);
+  cursor: pointer;
+  text-decoration: none;
+  line-height: 1;
+}
+.yvb-page-services .yvb-snav-item:hover {
+  color: var(--yvb-mauve);
+  border-bottom-color: var(--yvb-mauve-pale);
+}
+.yvb-page-services .yvb-snav-item.yvb-active {
+  color: var(--yvb-mauve);
+  border-bottom-color: var(--yvb-mauve);
+}
+.yvb-page-services .yvb-snav-item iconify-icon { color: inherit; }
+
+/* ============================================================
+   BLOCS SERVICE – alternance gauche / droite
+============================================================ */
+.yvb-page-services .yvb-svc-block {
+  padding: var(--yvb-section-pad) 0;
+  position: relative;
+}
+.yvb-page-services .yvb-svc-block:nth-child(even) { background: var(--yvb-gris-light); }
+.yvb-page-services .yvb-svc-block:nth-child(odd)  { background: var(--yvb-blanc-off); }
+
+.yvb-page-services .yvb-svc-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.yvb-page-services .yvb-svc-block:nth-child(even) .yvb-svc-inner { direction: rtl; }
+.yvb-page-services .yvb-svc-block:nth-child(even) .yvb-svc-inner > * { direction: ltr; }
+
+/* Image */
+.yvb-page-services .yvb-svc-img-wrap { position: relative; }
+.yvb-page-services .yvb-svc-img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  border-radius: var(--yvb-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--yvb-shadow-lg);
+  position: relative;
+}
+.yvb-page-services .yvb-svc-img-bg {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.7s ease;
+}
+.yvb-page-services .yvb-svc-img:hover .yvb-svc-img-bg { transform: scale(1.04); }
+
+/* Numéro déco */
+.yvb-page-services .yvb-svc-deco-num {
+  position: absolute;
+  bottom: -28px;
+  right: -20px;
+  font-family: var(--yvb-font-titre);
+  font-size: 120px;
+  font-weight: 300;
+  color: rgba(123,94,167,0.08);
+  line-height: 1;
+  pointer-events: none;
+  z-index: 0;
+  user-select: none;
+}
+.yvb-page-services .yvb-svc-block:nth-child(even) .yvb-svc-deco-num {
+  right: auto;
+  left: -20px;
+  color: rgba(201,168,76,0.06);
+}
+
+/* Badge flottant */
+.yvb-page-services .yvb-svc-badge {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: var(--yvb-blanc);
+  border-radius: var(--yvb-radius-md);
+  padding: 12px 18px;
+  box-shadow: var(--yvb-shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.yvb-page-services .yvb-svc-badge-icon {
+  width: 40px; height: 40px;
+  background: var(--yvb-mauve-pale);
+  border-radius: var(--yvb-radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.yvb-page-services .yvb-svc-badge-txt { line-height: 1.3; }
+.yvb-page-services .yvb-svc-badge-txt strong { font-size: 14px; font-weight: 600; color: var(--yvb-noir); display: block; }
+.yvb-page-services .yvb-svc-badge-txt span   { font-size: 11px; color: var(--yvb-gris-mid); }
+
+/* Accent or coin */
+.yvb-page-services .yvb-svc-or-accent {
+  position: absolute;
+  top: -12px; right: -12px;
+  width: 56px; height: 56px;
+  background: linear-gradient(135deg, var(--yvb-or), var(--yvb-or-light));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 16px rgba(201,168,76,0.4);
+  z-index: 2;
+}
+
+/* Texte */
+.yvb-page-services .yvb-svc-text { position: relative; z-index: 1; }
+.yvb-page-services .yvb-svc-num-row {
+  display: flex; align-items: center;
+  gap: 12px; margin-bottom: 20px;
+}
+.yvb-page-services .yvb-svc-num {
+  font-family: var(--yvb-font-titre);
+  font-size: 14px; font-weight: 600;
+  color: var(--yvb-or); letter-spacing: 3px;
+}
+.yvb-page-services .yvb-svc-num-line {
+  flex: 1; max-width: 48px; height: 1px;
+  background: linear-gradient(90deg, var(--yvb-or), transparent);
+}
+.yvb-page-services .yvb-svc-h2 {
+  font-family: var(--yvb-font-titre);
+  font-size: clamp(30px, 3.5vw, 44px);
+  font-weight: 500; color: var(--yvb-noir);
+  line-height: 1.1; margin-bottom: 12px;
+}
+.yvb-page-services .yvb-svc-h2 em { color: var(--yvb-mauve); font-style: italic; }
+.yvb-page-services .yvb-svc-subtitle {
+  font-family: var(--yvb-font-corps);
+  font-size: 14px; font-weight: 600;
+  letter-spacing: 0.5px; color: var(--yvb-mauve-light); margin-bottom: 20px;
+}
+.yvb-page-services .yvb-svc-desc {
+  font-size: 16px; line-height: 1.85;
+  color: var(--yvb-gris-mid); margin-bottom: 28px;
+}
+.yvb-page-services .yvb-svc-desc-sec {
+  font-size: 15px; line-height: 1.8;
+  color: var(--yvb-gris-mid); margin-bottom: 32px;
+  padding: 20px 24px;
+  background: var(--yvb-mauve-pale);
+  border-left: 3px solid var(--yvb-mauve);
+  border-radius: 0 var(--yvb-radius-md) var(--yvb-radius-md) 0;
+}
+.yvb-page-services .yvb-svc-desc-sec strong { color: var(--yvb-mauve-deep); }
+
+/* Checklist */
+.yvb-page-services .yvb-checklist { display: flex; flex-direction: column; gap: 10px; margin-bottom: 36px; }
+.yvb-page-services .yvb-check {
+  display: flex; align-items: flex-start;
+  gap: 12px; font-size: 14px; color: var(--yvb-gris); line-height: 1.55;
+}
+.yvb-page-services .yvb-check-ico {
+  width: 22px; height: 22px;
+  background: var(--yvb-mauve-pale); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 1px;
+}
+.yvb-page-services .yvb-check-ico iconify-icon { font-size: 12px; color: var(--yvb-mauve); }
+
+/* Points 2 colonnes */
+.yvb-page-services .yvb-points {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 12px; margin-bottom: 36px;
+}
+.yvb-page-services .yvb-point {
+  display: flex; align-items: flex-start;
+  gap: 10px; padding: 14px 16px;
+  background: var(--yvb-blanc);
+  border-radius: var(--yvb-radius-md);
+  border: 1px solid rgba(123,94,167,0.1);
+  transition: all var(--yvb-transition-f);
+}
+.yvb-page-services .yvb-svc-block:nth-child(even) .yvb-point { background: rgba(255,255,255,0.6); }
+.yvb-page-services .yvb-point:hover { border-color: var(--yvb-mauve); transform: translateY(-2px); box-shadow: var(--yvb-shadow-sm); }
+.yvb-page-services .yvb-point-ico {
+  width: 32px; height: 32px;
+  background: var(--yvb-mauve-pale); border-radius: var(--yvb-radius-sm);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.yvb-page-services .yvb-point-txt { font-size: 13px; font-weight: 500; color: var(--yvb-noir); line-height: 1.4; padding-top: 6px; }
+.yvb-page-services .yvb-point-sub { font-size: 11px; color: var(--yvb-gris-mid); line-height: 1.4; margin-top: 2px; font-weight: 400; }
+
+/* Stats */
+.yvb-page-services .yvb-stats {
+  display: flex; gap: 32px;
+  padding: 28px 32px;
+  background: var(--yvb-blanc);
+  border-radius: var(--yvb-radius-lg);
+  border: 1px solid rgba(123,94,167,0.1);
+  margin-bottom: 32px; flex-wrap: wrap;
+}
+.yvb-page-services .yvb-svc-block:nth-child(even) .yvb-stats { background: rgba(255,255,255,0.65); }
+.yvb-page-services .yvb-stat { text-align: center; flex: 1; min-width: 80px; }
+.yvb-page-services .yvb-stat-val {
+  font-family: var(--yvb-font-titre);
+  font-size: 36px; font-weight: 500;
+  color: var(--yvb-mauve-deep); line-height: 1; margin-bottom: 4px;
+}
+.yvb-page-services .yvb-stat-lbl { font-size: 11px; color: var(--yvb-gris-mid); letter-spacing: 0.5px; line-height: 1.35; }
+
+/* CTA row */
+.yvb-page-services .yvb-cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+
+/* ============================================================
+   SECTION LÉGAL – fond sombre
+   Colonne gauche sticky sur desktop (CSS natif)
+============================================================ */
+.yvb-page-services .yvb-legal {
+  position: relative;
+  padding: var(--yvb-section-pad) 0;
+  background: var(--yvb-noir-soft);
+  /* PAS de overflow:hidden → nécessaire pour que sticky fonctionne */
+}
+.yvb-page-services .yvb-legal::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1800&q=80');
+  background-size: cover; background-position: center;
+  opacity: 0.06; z-index: 0; pointer-events: none;
+}
+.yvb-page-services .yvb-legal::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(123,94,167,0.18) 0%, transparent 60%);
+  z-index: 1; pointer-events: none;
+}
+.yvb-page-services .yvb-legal .yvb-wrap { position: relative; z-index: 2; }
+.yvb-page-services .yvb-legal .yvb-eyebrow { color: var(--yvb-or); }
+
+.yvb-page-services .yvb-legal-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 80px;
+  align-items: start; /* requis pour que sticky fonctionne dans une grid */
+}
+
+/* Colonne gauche : sticky dès que la section dépasse le haut de l'écran */
+.yvb-page-services .yvb-legal-left {
+  position: sticky;
+  top: var(--yvb-legal-sticky-top); /* calculé par JS : header WP + nav services + marge */
+  align-self: start;
+}
+
+.yvb-page-services .yvb-legal-title {
+  font-family: var(--yvb-font-titre);
+  font-size: clamp(30px, 3.5vw, 44px);
+  font-weight: 400; color: var(--yvb-blanc);
+  line-height: 1.1; margin-bottom: 20px;
+}
+.yvb-page-services .yvb-legal-title em { font-style: italic; color: var(--yvb-or-light); }
+.yvb-page-services .yvb-legal-desc {
+  font-size: 16px; line-height: 1.85;
+  color: rgba(255,255,255,0.6); margin-bottom: 36px;
+}
+
+/* Grille cartes légal */
+.yvb-page-services .yvb-legal-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.yvb-page-services .yvb-legal-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--yvb-radius-md);
+  padding: 24px;
+  transition: all var(--yvb-transition-f);
+  position: relative; overflow: hidden;
+}
+.yvb-page-services .yvb-legal-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--yvb-mauve), var(--yvb-or));
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.35s ease;
+}
+.yvb-page-services .yvb-legal-card:hover::before { transform: scaleX(1); }
+.yvb-page-services .yvb-legal-card:hover { background: rgba(123,94,167,0.12); border-color: rgba(123,94,167,0.25); }
+.yvb-page-services .yvb-lc-ico {
+  width: 48px; height: 48px;
+  background: rgba(123,94,167,0.2); border-radius: var(--yvb-radius-md);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 16px; transition: background 0.3s;
+}
+.yvb-page-services .yvb-legal-card:hover .yvb-lc-ico { background: rgba(123,94,167,0.35); }
+.yvb-page-services .yvb-lc-title { font-size: 15px; font-weight: 600; color: var(--yvb-blanc); margin-bottom: 8px; }
+.yvb-page-services .yvb-lc-desc  { font-size: 13px; line-height: 1.7; color: rgba(255,255,255,0.5); }
+
+/* ============================================================
+   CTA FINAL
+============================================================ */
+.yvb-page-services .yvb-cta-final {
+  position: relative;
+  padding: var(--yvb-section-pad) 0;
+  background: var(--yvb-mauve-deep);
+  overflow: hidden; text-align: center;
+}
+.yvb-page-services .yvb-cta-final::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1800&q=80');
+  background-size: cover; background-position: center;
+  opacity: 0.08; z-index: 0; pointer-events: none;
+}
+.yvb-page-services .yvb-cta-final::after {
+  content: '\201C';
+  position: absolute; top: -80px; left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--yvb-font-titre); font-size: 360px;
+  color: rgba(255,255,255,0.03); pointer-events: none; line-height: 1; z-index: 1;
+}
+.yvb-page-services .yvb-cta-final .yvb-wrap { position: relative; z-index: 2; }
+.yvb-page-services .yvb-cta-quote {
+  font-family: var(--yvb-font-titre);
+  font-size: clamp(30px, 4.5vw, 58px);
+  font-weight: 400; font-style: italic;
+  color: var(--yvb-blanc); line-height: 1.2; margin-bottom: 16px;
+}
+.yvb-page-services .yvb-cta-quote span { color: var(--yvb-or-light); }
+.yvb-page-services .yvb-cta-sub {
+  font-size: 17px; color: rgba(255,255,255,0.65);
+  max-width: 520px; margin: 0 auto 44px; line-height: 1.8;
+}
+.yvb-page-services .yvb-cta-btns { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+@media (max-width: 900px) {
+  .yvb-page-services { --yvb-section-pad: 70px; }
+  .yvb-page-services .yvb-wrap { padding: 0 24px; }
+  .yvb-page-services .yvb-svc-inner { grid-template-columns: 1fr; gap: 48px; }
+  .yvb-page-services .yvb-svc-block:nth-child(even) .yvb-svc-inner { direction: ltr; }
+  .yvb-page-services .yvb-svc-deco-num { display: none; }
+  .yvb-page-services .yvb-legal-inner { grid-template-columns: 1fr; gap: 48px; }
+  /* Sur mobile : le sticky légal n'est pas nécessaire */
+  .yvb-page-services .yvb-legal-left { position: static; }
+  .yvb-page-services .yvb-snav-item { padding: 16px; font-size: 11px; }
+  .yvb-page-services .yvb-hero-pills { display: none; }
+  .yvb-page-services .yvb-points { grid-template-columns: 1fr; }
+  .yvb-page-services .yvb-stats { gap: 20px; padding: 20px 24px; }
+  .yvb-page-services .yvb-legal-cards { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .yvb-page-services .yvb-wrap { padding: 0 18px; }
+  .yvb-page-services .yvb-hero { min-height: 70vh; }
+  .yvb-page-services .yvb-hero-h1 { font-size: 34px; }
+  .yvb-page-services .yvb-cta-row { flex-direction: column; }
+  .yvb-page-services .yvb-cta-row .yvb-btn { width: 100%; justify-content: center; }
+  .yvb-page-services .yvb-cta-btns { flex-direction: column; align-items: center; }
+  .yvb-page-services .yvb-cta-btns .yvb-btn { width: 100%; justify-content: center; max-width: 320px; }
+  .yvb-page-services .yvb-stats { flex-direction: column; gap: 16px; }
+}
+</style>
+</head>
+<body>
+
+<article class="yvb-page-services" id="yvb-page-services">
+
+  <!-- ── HERO ── -->
+  <section class="yvb-hero" aria-labelledby="yvb-h1">
+    <div class="yvb-hero-bg"></div>
+    <div class="yvb-hero-overlay"></div>
+    <div class="yvb-hero-radial"></div>
+    <div class="yvb-wrap">
+      <div class="yvb-hero-content">
+        <nav class="yvb-breadcrumb" aria-label="Fil d'Ariane">
+          <a href="#">Accueil</a>
+          <iconify-icon icon="solar:alt-arrow-right-bold" class="yvb-icon-xs"></iconify-icon>
+          <span>Services</span>
+        </nav>
+        <h1 class="yvb-hero-h1" id="yvb-h1">
+          <em>Des services immobiliers complets
+          pour chaque étape de votre projet</em>
+        </h1>
+        <p class="yvb-hero-desc">
+          De la recherche de votre propriété idéale jusqu'à la signature chez le notaire, Yvenie Jean Baptiste vous accompagne avec expertise, transparence et un dévouement total — sur toute la Rive-Sud de Montréal.
+        </p>
+        <div class="yvb-hero-pills">
+          <div class="yvb-hero-pill"><iconify-icon icon="solar:home-add-bold-duotone" class="yvb-icon-xs yvb-icon-or"></iconify-icon> Achat immobilier</div>
+          <div class="yvb-hero-pill"><iconify-icon icon="solar:tag-price-bold-duotone" class="yvb-icon-xs yvb-icon-or"></iconify-icon> Vente immobilière</div>
+          <div class="yvb-hero-pill"><iconify-icon icon="solar:compass-bold-duotone" class="yvb-icon-xs yvb-icon-or"></iconify-icon> Accompagnement stratégique</div>
+          <div class="yvb-hero-pill"><iconify-icon icon="solar:hand-shake-bold-duotone" class="yvb-icon-xs yvb-icon-or"></iconify-icon> Négociation</div>
+          <div class="yvb-hero-pill"><iconify-icon icon="solar:shield-check-bold-duotone" class="yvb-icon-xs yvb-icon-or"></iconify-icon> Transactions sécurisées</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NAV ANCRES – STICKY NATIF ── -->
+  <nav class="yvb-snav" id="yvb-snav" aria-label="Navigation services">
+    <div class="yvb-wrap">
+      <div class="yvb-snav-inner">
+        <a href="#yvb-achat"       class="yvb-snav-item yvb-active"><iconify-icon icon="solar:home-add-bold-duotone"    class="yvb-icon-sm yvb-icon-mauve"></iconify-icon> Achat</a>
+        <a href="#yvb-vente"       class="yvb-snav-item"><iconify-icon icon="solar:tag-price-bold-duotone"    class="yvb-icon-sm yvb-icon-mauve"></iconify-icon> Vente</a>
+        <a href="#yvb-strategie"   class="yvb-snav-item"><iconify-icon icon="solar:compass-bold-duotone"      class="yvb-icon-sm yvb-icon-mauve"></iconify-icon> Stratégie</a>
+        <a href="#yvb-negociation" class="yvb-snav-item"><iconify-icon icon="solar:hand-shake-bold-duotone"   class="yvb-icon-sm yvb-icon-mauve"></iconify-icon> Négociation</a>
+        <a href="#yvb-juridique"   class="yvb-snav-item"><iconify-icon icon="solar:shield-check-bold-duotone" class="yvb-icon-sm yvb-icon-mauve"></iconify-icon> Légal &amp; Sécurité</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── SERVICE 1 – ACHAT ── -->
+  <section id="yvb-achat" class="yvb-svc-block" aria-labelledby="yvb-svc1-h">
+    <div class="yvb-wrap">
+      <div class="yvb-svc-inner">
+        <div class="yvb-svc-img-wrap yvb-reveal-l">
+          <div class="yvb-svc-img">
+            <div class="yvb-svc-img-bg" style="background-image:url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1000&q=80'); background-position:center 35%;"></div>
+            <div class="yvb-svc-badge">
+              <div class="yvb-svc-badge-icon"><iconify-icon icon="solar:home-smile-angle-bold-duotone" class="yvb-icon-md yvb-icon-mauve yvb-icon-bounce-y"></iconify-icon></div>
+              <div class="yvb-svc-badge-txt"><strong>Achat assisté</strong><span>De la recherche à la remise des clés</span></div>
+            </div>
+          </div>
+          <div class="yvb-svc-or-accent"><iconify-icon icon="solar:key-bold-duotone" class="yvb-icon-md yvb-icon-white"></iconify-icon></div>
+          <div class="yvb-svc-deco-num">01</div>
+        </div>
+        <div class="yvb-svc-text yvb-reveal-r">
+          <div class="yvb-svc-num-row">
+            <span class="yvb-svc-num">01</span>
+            <div class="yvb-svc-num-line"></div>
+            <span class="yvb-eyebrow" style="margin-bottom:0;">Achat immobilier</span>
+          </div>
+          <h2 class="yvb-svc-h2" id="yvb-svc1-h">Acheter votre propriété sur la Rive-Sud de Montréal</h2>
+          <p class="yvb-svc-subtitle">Un accompagnement de A à Z pour concrétiser votre projet d'achat</p>
+          <p class="yvb-svc-desc">Acheter une maison ou un condo est l'une des décisions les plus importantes de votre vie. Sur la Rive-Sud de Montréal — que ce soit à Longueuil, Brossard, Sainte-Julie, Carignan ou Mont-Saint-Hilaire — je vous guide à travers chaque étape avec clarté et assurance. Mon rôle est de vous trouver la propriété qui correspond réellement à vos besoins, votre style de vie et votre budget.</p>
+          <div class="yvb-checklist">
+            <div class="yvb-check"><div class="yvb-check-ico"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div><span><strong>Analyse de vos besoins :</strong> recherche ciblée selon votre budget, vos critères et votre secteur de prédilection sur la Rive-Sud.</span></div>
+            <div class="yvb-check"><div class="yvb-check-ico"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div><span><strong>Organisation des visites :</strong> sélection rigoureuse des propriétés pour ne visiter que celles qui correspondent vraiment à vos attentes.</span></div>
+            <div class="yvb-check"><div class="yvb-check-ico"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div><span><strong>Évaluation objective :</strong> analyse comparative du marché pour vous assurer de payer le juste prix.</span></div>
+            <div class="yvb-check"><div class="yvb-check-ico"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div><span><strong>Rédaction des offres :</strong> protection maximale de vos intérêts dans chaque clause de l'offre d'achat.</span></div>
+            <div class="yvb-check"><div class="yvb-check-ico"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div><span><strong>Suivi jusqu'au notaire :</strong> coordination avec les inspecteurs, les prêteurs et les notaires pour une transaction sans stress.</span></div>
+          </div>
+          <div class="yvb-cta-row">
+            <a href="tel:+15145717582" class="yvb-btn yvb-btn-primary"><iconify-icon icon="solar:phone-calling-bold-duotone" class="yvb-icon-sm yvb-icon-shake"></iconify-icon> Discuter d'un projet d'achat immobilier</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICE 2 – VENTE ── -->
+  <section id="yvb-vente" class="yvb-svc-block" aria-labelledby="yvb-svc2-h">
+    <div class="yvb-wrap">
+      <div class="yvb-svc-inner">
+        <div class="yvb-svc-img-wrap yvb-reveal-r">
+          <div class="yvb-svc-img">
+            <div class="yvb-svc-img-bg" style="background-image:url('/wp-content/uploads/2026/05/vente-immobiliere-scaled.jpg'); background-position:center 45%;"></div>
+            <div class="yvb-svc-badge">
+              <div class="yvb-svc-badge-icon"><iconify-icon icon="solar:tag-price-bold-duotone" class="yvb-icon-md yvb-icon-mauve yvb-icon-swing"></iconify-icon></div>
+              <div class="yvb-svc-badge-txt"><strong>Vente stratégique</strong><span>Maximiser la valeur de votre bien</span></div>
+            </div>
+          </div>
+          <div class="yvb-svc-or-accent"><iconify-icon icon="solar:chart-bold-duotone" class="yvb-icon-md yvb-icon-white"></iconify-icon></div>
+          <div class="yvb-svc-deco-num">02</div>
+        </div>
+        <div class="yvb-svc-text yvb-reveal-l">
+          <div class="yvb-svc-num-row">
+            <span class="yvb-svc-num">02</span>
+            <div class="yvb-svc-num-line"></div>
+            <span class="yvb-eyebrow" style="margin-bottom:0;">Vente immobilière</span>
+          </div>
+          <h2 class="yvb-svc-h2" id="yvb-svc2-h">Vendre votre propriété au meilleur prix possible</h2>
+          <p class="yvb-svc-subtitle">Stratégie personnalisée, visibilité maximale et négociation experte</p>
+          <p class="yvb-svc-desc">Vendre une propriété sur la Rive-Sud de Montréal demande bien plus qu'une simple annonce en ligne. C'est une stratégie complète : évaluation réaliste, préparation soignée, mise en marché ciblée et négociation habile. Je m'occupe de tout pour que vous puissiez vendre rapidement, au meilleur prix et en toute sérénité.</p>
+          <div class="yvb-points">
+            <div class="yvb-point"><div class="yvb-point-ico"><iconify-icon icon="solar:chart-2-bold-duotone" class="yvb-icon-sm yvb-icon-mauve yvb-icon-pulse"></iconify-icon></div><div><div class="yvb-point-txt">Évaluation du marché</div><div class="yvb-point-sub">Analyse comparative réaliste</div></div></div>
+            <div class="yvb-point"><div class="yvb-point-ico"><iconify-icon icon="solar:camera-bold-duotone" class="yvb-icon-sm yvb-icon-mauve yvb-icon-glow"></iconify-icon></div><div><div class="yvb-point-txt">Mise en valeur</div><div class="yvb-point-sub">Photos et présentation premium</div></div></div>
+            <div class="yvb-point"><div class="yvb-point-ico"><iconify-icon icon="solar:global-bold-duotone" class="yvb-icon-sm yvb-icon-mauve yvb-icon-spin"></iconify-icon></div><div><div class="yvb-point-txt">Visibilité étendue</div><div class="yvb-point-sub">Portails, réseaux, MLS</div></div></div>
+            <div class="yvb-point"><div class="yvb-point-ico"><iconify-icon icon="solar:hand-shake-bold-duotone" class="yvb-icon-sm yvb-icon-mauve yvb-icon-swing"></iconify-icon></div><div><div class="yvb-point-txt">Négociation experte</div><div class="yvb-point-sub">Défense de votre prix</div></div></div>
+            <div class="yvb-point"><div class="yvb-point-ico"><iconify-icon icon="solar:document-bold-duotone" class="yvb-icon-sm yvb-icon-mauve yvb-icon-bounce-y"></iconify-icon></div><div><div class="yvb-point-txt">Documents complets</div><div class="yvb-point-sub">Formulaires OACIQ conformes</div></div></div>
+            <div class="yvb-point"><div class="yvb-point-ico"><iconify-icon icon="solar:clock-circle-bold-duotone" class="yvb-icon-sm yvb-icon-mauve yvb-icon-spin"></iconify-icon></div><div><div class="yvb-point-txt">Suivi en temps réel</div><div class="yvb-point-sub">Informé(e) à chaque étape</div></div></div>
+          </div>
+          <div class="yvb-cta-row">
+            <a href="tel:+15145717582" class="yvb-btn yvb-btn-primary"><iconify-icon icon="solar:phone-calling-bold-duotone" class="yvb-icon-sm yvb-icon-shake"></iconify-icon> Évaluer ma propriété</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICE 3 – ACCOMPAGNEMENT STRATÉGIQUE ── -->
+  <section id="yvb-strategie" class="yvb-svc-block" aria-labelledby="yvb-svc3-h">
+    <div class="yvb-wrap">
+      <div class="yvb-svc-inner">
+        <div class="yvb-svc-img-wrap yvb-reveal-l">
+          <div class="yvb-svc-img">
+            <div class="yvb-svc-img-bg" style="background-image:url('/wp-content/uploads/2026/05/accompagnement-perosonnalise-scaled.jpg'); background-position:center 25%;"></div>
+            <div class="yvb-svc-badge">
+              <div class="yvb-svc-badge-icon"><iconify-icon icon="solar:compass-bold-duotone" class="yvb-icon-md yvb-icon-mauve yvb-icon-spin"></iconify-icon></div>
+              <div class="yvb-svc-badge-txt"><strong>Stratégie sur mesure</strong><span>Adaptée à votre situation unique</span></div>
+            </div>
+          </div>
+          <div class="yvb-svc-or-accent"><iconify-icon icon="solar:compass-bold-duotone" class="yvb-icon-md yvb-icon-white"></iconify-icon></div>
+          <div class="yvb-svc-deco-num">03</div>
+        </div>
+        <div class="yvb-svc-text yvb-reveal-r">
+          <div class="yvb-svc-num-row">
+            <span class="yvb-svc-num">03</span>
+            <div class="yvb-svc-num-line"></div>
+            <span class="yvb-eyebrow" style="margin-bottom:0;">Accompagnement stratégique</span>
+          </div>
+          <h2 class="yvb-svc-h2" id="yvb-svc3-h">Un accompagnement personnalisé, du conseil à la conclusion</h2>
+          <p class="yvb-svc-subtitle">Votre projet immobilier mérite une stratégie réfléchie et adaptée</p>
+          <p class="yvb-svc-desc">Chaque client a une situation unique : premier acheteur, investisseur, famille en transition, retraite… Mon rôle est de comprendre en profondeur votre réalité, vos objectifs à court et long terme, puis d'élaborer avec vous une stratégie immobilière efficace et réaliste sur la Rive-Sud de Montréal.</p>
+          <div class="yvb-checklist">
+            <div class="yvb-check"><div class="yvb-check-ico"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div><span><strong>Consultation initiale approfondie :</strong> écoute active, analyse de votre situation financière, de vos besoins et de vos priorités.</span></div>
+            <div class="yvb-check"><div class="yvb-check-ico"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div><span><strong>Plan d'action personnalisé :</strong> étapes claires, calendrier réaliste et stratégie adaptée à votre budget et vos objectifs.</span></div>
+            <div class="yvb-check"><div class="yvb-check-ico"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div><span><strong>Conseils en continu :</strong> disponible à tout moment pour répondre à vos questions, vous rassurer et adapter la stratégie si nécessaire.</span></div>
+            <div class="yvb-check"><div class="yvb-check-ico"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div><span><strong>Réseau de professionnels :</strong> accès à des inspecteurs en bâtiment, notaires, courtiers hypothécaires et entrepreneurs de confiance.</span></div>
+            <div class="yvb-check"><div class="yvb-check-ico"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div><span><strong>Transparence totale :</strong> aucune décision importante n'est prise sans que vous en soyez pleinement informé(e) et d'accord.</span></div>
+          </div>
+          <div class="yvb-cta-row">
+            <a href="tel:+15145717582" class="yvb-btn yvb-btn-primary"><iconify-icon icon="solar:phone-calling-bold-duotone" class="yvb-icon-sm yvb-icon-shake"></iconify-icon> Parler de ma situation</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICE 4 – NÉGOCIATION ── -->
+  <section id="yvb-negociation" class="yvb-svc-block" aria-labelledby="yvb-svc4-h">
+    <div class="yvb-wrap">
+      <div class="yvb-svc-inner">
+        <div class="yvb-svc-img-wrap yvb-reveal-r">
+          <div class="yvb-svc-img">
+            <div class="yvb-svc-img-bg" style="background-image:url('/wp-content/uploads/2026/05/negociation-immobiliere-scaled.jpg'); background-position:center 40%;"></div>
+            <div class="yvb-svc-badge">
+              <div class="yvb-svc-badge-icon"><iconify-icon icon="solar:hand-shake-bold-duotone" class="yvb-icon-md yvb-icon-mauve yvb-icon-swing"></iconify-icon></div>
+              <div class="yvb-svc-badge-txt"><strong>Négociation habile</strong><span>Votre meilleur allié à la table</span></div>
+            </div>
+          </div>
+          <div class="yvb-svc-or-accent"><iconify-icon icon="solar:hand-shake-bold-duotone" class="yvb-icon-md yvb-icon-white"></iconify-icon></div>
+          <div class="yvb-svc-deco-num">04</div>
+        </div>
+        <div class="yvb-svc-text yvb-reveal-l">
+          <div class="yvb-svc-num-row">
+            <span class="yvb-svc-num">04</span>
+            <div class="yvb-svc-num-line"></div>
+            <span class="yvb-eyebrow" style="margin-bottom:0;">Négociation immobilière</span>
+          </div>
+          <h2 class="yvb-svc-h2" id="yvb-svc4-h">Une négociatrice habile entièrement à vos côtés</h2>
+          <p class="yvb-svc-subtitle">Défense de vos intérêts à chaque étape de la négociation</p>
+          <p class="yvb-svc-desc">La négociation est l'une des étapes les plus critiques d'une transaction immobilière. Qu'il s'agisse de négocier le prix d'achat, les conditions de la vente, les réparations à effectuer ou les délais de livraison, je représente vos intérêts avec fermeté, habileté et éthique. Mon objectif est simple : obtenir les meilleures conditions possibles pour vous.</p>
+          <div class="yvb-points">
+            <div class="yvb-point"><div class="yvb-point-ico"><iconify-icon icon="solar:shield-bold-duotone" class="yvb-icon-sm yvb-icon-mauve yvb-icon-pulse"></iconify-icon></div><div><div class="yvb-point-txt">Protection de vos intérêts</div><div class="yvb-point-sub">En tout temps, sans compromis</div></div></div>
+            <div class="yvb-point"><div class="yvb-point-ico"><iconify-icon icon="solar:chart-bold-duotone" class="yvb-icon-sm yvb-icon-mauve yvb-icon-bounce-y"></iconify-icon></div><div><div class="yvb-point-txt">Arguments factuels</div><div class="yvb-point-sub">Basés sur les données du marché</div></div></div>
+            <div class="yvb-point"><div class="yvb-point-ico"><iconify-icon icon="solar:clock-bold-duotone" class="yvb-icon-sm yvb-icon-mauve yvb-icon-spin"></iconify-icon></div><div><div class="yvb-point-txt">Réactivité</div><div class="yvb-point-sub">Réponse rapide aux offres</div></div></div>
+            <div class="yvb-point"><div class="yvb-point-ico"><iconify-icon icon="solar:star-bold-duotone" class="yvb-icon-sm yvb-icon-mauve yvb-icon-glow"></iconify-icon></div><div><div class="yvb-point-txt">Résultats concrets</div><div class="yvb-point-sub">Conditions optimisées</div></div></div>
+          </div>
+          <div class="yvb-cta-row">
+            <a href="tel:+15145717582" class="yvb-btn yvb-btn-primary"><iconify-icon icon="solar:phone-calling-bold-duotone" class="yvb-icon-sm yvb-icon-shake"></iconify-icon> Obtenir mon soutien</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICE 5 – LÉGAL & SÉCURITÉ ── -->
+  <section id="yvb-juridique" class="yvb-legal" aria-labelledby="yvb-svc5-h">
+    <div class="yvb-wrap">
+      <div class="yvb-legal-inner">
+        <div class="yvb-legal-left yvb-reveal-l">
+          <span class="yvb-eyebrow">Légal &amp; Sécurité</span>
+          <h2 class="yvb-legal-title" id="yvb-svc5-h">
+            Des transactions sécurisées, conformes et sans mauvaises surprises
+          </h2>
+          <p class="yvb-legal-desc">
+            Le cadre légal immobilier au Québec est précis et exigeant. Ma maîtrise des lois, des règlements et des pratiques de l'OACIQ vous protège à chaque étape. Vous n'avez pas à vous inquiéter — je veille pour vous.
+          </p>
+          <a href="tel:+15145717582" class="yvb-btn yvb-btn-or">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="yvb-icon-sm yvb-icon-shake"></iconify-icon>
+            514 571-7582
+          </a>
+        </div>
+        <div class="yvb-reveal-r">
+          <div class="yvb-legal-cards">
+            <div class="yvb-legal-card">
+              <div class="yvb-lc-ico"><iconify-icon icon="solar:shield-check-bold-duotone" class="yvb-icon-md yvb-icon-glow" style="color:var(--yvb-mauve-light);"></iconify-icon></div>
+              <div class="yvb-lc-title">Lois immobilières du Québec</div>
+              <div class="yvb-lc-desc">Maîtrise complète de la Loi sur le courtage immobilier, du Code civil et de toutes les obligations légales applicables à votre transaction.</div>
+            </div>
+            <div class="yvb-legal-card">
+              <div class="yvb-lc-ico"><iconify-icon icon="solar:document-bold-duotone" class="yvb-icon-md yvb-icon-bounce-y" style="color:var(--yvb-mauve-light);"></iconify-icon></div>
+              <div class="yvb-lc-title">Formulaires OACIQ</div>
+              <div class="yvb-lc-desc">Excellente connaissance et maîtrise de tous les formulaires réglementaires de l'OACIQ pour des documents complets et conformes.</div>
+            </div>
+            <div class="yvb-legal-card">
+              <div class="yvb-lc-ico"><iconify-icon icon="solar:eye-bold-duotone" class="yvb-icon-md yvb-icon-pulse" style="color:var(--yvb-mauve-light);"></iconify-icon></div>
+              <div class="yvb-lc-title">Obligations de divulgation</div>
+              <div class="yvb-lc-desc">Accompagnement rigoureux dans les déclarations du vendeur et la transparence requise pour protéger toutes les parties.</div>
+            </div>
+            <div class="yvb-legal-card">
+              <div class="yvb-lc-ico"><iconify-icon icon="solar:lock-bold-duotone" class="yvb-icon-md yvb-icon-swing" style="color:var(--yvb-mauve-light);"></iconify-icon></div>
+              <div class="yvb-lc-title">Protection des données</div>
+              <div class="yvb-lc-desc">Vos informations personnelles et financières sont traitées avec une confidentialité absolue, conformément aux lois en vigueur.</div>
+            </div>
+            <div class="yvb-legal-card">
+              <div class="yvb-lc-ico"><iconify-icon icon="solar:hand-money-bold-duotone" class="yvb-icon-md yvb-icon-glow" style="color:var(--yvb-mauve-light);"></iconify-icon></div>
+              <div class="yvb-lc-title">Dépôts et conditions</div>
+              <div class="yvb-lc-desc">Gestion sécurisée des dépôts, respect des conditions suspensives et suivi des délais légaux pour une transaction sans risque.</div>
+            </div>
+            <div class="yvb-legal-card">
+              <div class="yvb-lc-ico"><iconify-icon icon="solar:diploma-bold-duotone" class="yvb-icon-md yvb-icon-spin" style="color:var(--yvb-mauve-light);"></iconify-icon></div>
+              <div class="yvb-lc-title">Encadrement OACIQ</div>
+              <div class="yvb-lc-desc">Exercice sous la supervision de l'OACIQ, garantissant un niveau élevé de professionnalisme, d'éthique et de protection du consommateur.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA FINAL ── -->
+  <section id="yvb-contact" class="yvb-cta-final" aria-label="Appel à l'action">
+    <div class="yvb-wrap">
+      <div class="yvb-reveal">
+        <p class="yvb-cta-quote"><span>À vos côtés avec transparence et dévouement!</span></p>
+        <p class="yvb-cta-sub">Votre projet immobilier sur la Rive-Sud de Montréal mérite un accompagnement à la hauteur de vos attentes. Parlons-en — la première consultation est gratuite.</p>
+        <div class="yvb-cta-btns">
+          <a href="tel:+15145717582" class="yvb-btn yvb-btn-or"><iconify-icon icon="solar:phone-calling-bold-duotone" class="yvb-icon-sm yvb-icon-shake"></iconify-icon> 514 571-7582</a>
+          <a href="mailto:y-jean-baptiste@hotmail.com" class="yvb-btn yvb-btn-outline-blanc"><iconify-icon icon="solar:letter-bold-duotone" class="yvb-icon-sm yvb-icon-bounce-y"></iconify-icon> y-jean-baptiste@hotmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</article>
+
+<!-- ============================================================
+     JAVASCRIPT – IIFE, zéro variable globale
+============================================================ -->
+<script>
+(function () {
+  'use strict';
+
+  var root = document.getElementById('yvb-page-services');
+  var snav = document.getElementById('yvb-snav');
+  if (!root || !snav) return;
+
+  /* ── 1. Calcul de l'offset du header WordPress ──────────────
+     Détecte la barre admin WP + tout header de thème fixe/sticky.
+     Retourne la hauteur cumulée en px.
+  ─────────────────────────────────────────────────────────── */
+  function getWpHeaderHeight() {
+    var total = 0;
+    var adminBar = document.getElementById('wpadminbar');
+    if (adminBar) total += adminBar.offsetHeight;
+
+    var themeSelectors = [
+      'header#masthead', 'header.site-header', 'header.header',
+      '#header', '.site-header', '.navbar', '.top-bar'
+    ];
+    for (var i = 0; i < themeSelectors.length; i++) {
+      var el = document.querySelector(themeSelectors[i]);
+      if (el && el !== snav) {
+        var pos  = window.getComputedStyle(el).position;
+        var rect = el.getBoundingClientRect();
+        if ((pos === 'fixed' || pos === 'sticky') && rect.top <= 2) {
+          total = Math.max(total, Math.round(rect.bottom));
+        }
+      }
+    }
+    return total;
+  }
+
+  /* ── 2. Mise à jour des variables CSS ───────────────────────
+     --yvb-nav-top        : top de la nav sticky
+     --yvb-legal-sticky-top : top de la colonne légal sticky
+  ─────────────────────────────────────────────────────────── */
+  function applyOffsets() {
+    var wpH   = getWpHeaderHeight();
+    var snavH = snav.offsetHeight;
+    root.style.setProperty('--yvb-nav-top', wpH + 'px');
+    root.style.setProperty('--yvb-legal-sticky-top', (wpH + snavH + 16) + 'px');
+  }
+
+  applyOffsets();
+  window.addEventListener('resize', applyOffsets);
+  window.addEventListener('load',   applyOffsets);
+
+  /* ── 3. Scroll Reveal ───────────────────────────────────── */
+  var revealEls = root.querySelectorAll('.yvb-reveal, .yvb-reveal-l, .yvb-reveal-r');
+  if ('IntersectionObserver' in window) {
+    var revIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('yvb-visible'); revIO.unobserve(e.target); }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function (el) { revIO.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('yvb-visible'); });
+  }
+
+  /* ── 4. Surlignage actif de la nav au scroll ────────────── */
+  var sections = root.querySelectorAll(
+    '#yvb-achat, #yvb-vente, #yvb-strategie, #yvb-negociation, #yvb-juridique'
+  );
+  var navItems = root.querySelectorAll('.yvb-snav-item');
+
+  if ('IntersectionObserver' in window) {
+    var navIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          var id = entry.target.id;
+          navItems.forEach(function (item) {
+            item.classList.toggle('yvb-active', item.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    sections.forEach(function (s) { navIO.observe(s); });
+  }
+
+  /* ── 5. Smooth scroll au clic sur la nav ───────────────── */
+  navItems.forEach(function (item) {
+    item.addEventListener('click', function (e) {
+      e.preventDefault();
+      var target = document.querySelector(item.getAttribute('href'));
+      if (!target) return;
+      var offset = getWpHeaderHeight() + snav.offsetHeight + 8;
+      var top    = target.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    });
+  });
+
+})();
+</script>
+
+</body>
+</html>

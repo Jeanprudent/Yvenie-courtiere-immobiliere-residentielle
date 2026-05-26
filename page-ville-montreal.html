@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courtière Immobilière à Montréal & Rive-Sud | Yvenie Jean Baptiste</title>
+<meta name="description" content="Yvenie Jean Baptiste, courtière immobilière résidentielle à Montréal, Longueuil, Brossard, Sainte-Julie, Saint-Hubert, Carignan, Mont-Saint-Hilaire, Belœil et Candiac. Accompagnement avec transparence et dévouement.">
+<meta name="keywords" content="courtière immobilière Montréal, courtier immobilier Longueuil, courtier immobilier Brossard, courtier immobilier Sainte-Julie, courtier immobilier Rive-Sud, acheter maison Rive-Sud, vendre maison Montréal">
+<meta property="og:title" content="Courtière Immobilière Résidentielle – Grande Région de Montréal | Yvenie Jean Baptiste">
+<meta property="og:description" content="Votre courtière de confiance sur la Rive-Sud de Montréal. Accompagnement personnalisé à Longueuil, Brossard, Sainte-Julie, Saint-Hubert, Carignan, Mont-Saint-Hilaire, Belœil et Candiac.">
+<meta property="og:type" content="website">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Iconify -->
+<script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js"></script>
+
+<style>
+/* ============================================================
+   DESIGN TOKENS – Yvenie Jean Baptiste (identique)
+============================================================ */
+:root {
+  --mauve:        #7B5EA7;
+  --mauve-deep:   #5C3D8F;
+  --mauve-light:  #A68CC4;
+  --mauve-pale:   #F2EDF8;
+  --or:           #C9A84C;
+  --or-light:     #E2C97A;
+  --or-pale:      #FBF5E6;
+  --noir:         #0E0E0E;
+  --noir-soft:    #1A1A1A;
+  --gris:         #2E2E2E;
+  --gris-mid:     #6B6B6B;
+  --gris-light:   #F5F3F7;
+  --blanc:        #FFFFFF;
+  --blanc-off:    #FAFAF8;
+  --font-titre:   'Cormorant Garamond', Georgia, serif;
+  --font-corps:   'Jost', system-ui, sans-serif;
+  --radius-sm:    6px;
+  --radius-md:    12px;
+  --radius-lg:    20px;
+  --radius-xl:    32px;
+  --shadow-sm:    0 2px 12px rgba(123,94,167,0.10);
+  --shadow-md:    0 8px 32px rgba(123,94,167,0.16);
+  --shadow-lg:    0 20px 60px rgba(0,0,0,0.14);
+  --transition:   0.35s cubic-bezier(0.4,0,0.2,1);
+  --transition-fast: 0.2s ease;
+  --max-w:        1200px;
+  --section-pad:  100px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; overflow-x: hidden; }
+body {
+  font-family: var(--font-corps);
+  color: var(--gris);
+  background: var(--blanc);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ============================================================
+   UTILITAIRES
+============================================================ */
+.container {
+  max-width: var(--max-w);
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.section-pad { padding: var(--section-pad) 0; }
+
+.label-eyebrow {
+  font-family: var(--font-corps);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--or);
+  margin-bottom: 16px;
+  display: block;
+}
+.titre-h2 {
+  font-family: var(--font-titre);
+  font-size: clamp(32px, 4vw, 42px);
+  font-weight: 500;
+  line-height: 1.12;
+  color: var(--noir);
+  margin-bottom: 20px;
+}
+.titre-h2 em { font-style: italic; color: var(--mauve); }
+.divider-or {
+  width: 48px; height: 2px;
+  background: linear-gradient(90deg, var(--or), var(--or-light));
+  margin: 20px 0 32px;
+  border-radius: 2px;
+}
+.texte-lead {
+  font-size: 17px;
+  line-height: 1.85;
+  color: var(--gris-mid);
+}
+
+/* BOUTONS */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-corps);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 15px 32px;
+  border-radius: var(--radius-xl);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--mauve);
+  color: var(--blanc);
+  box-shadow: 0 4px 20px rgba(123,94,167,0.35);
+}
+.btn-primary:hover { background: var(--mauve-deep); transform: translateY(-2px); box-shadow: 0 8px 30px rgba(92,61,143,0.45); }
+.btn-or {
+  background: linear-gradient(135deg, var(--or), var(--or-light));
+  color: var(--noir);
+  box-shadow: 0 4px 20px rgba(201,168,76,0.35);
+}
+.btn-or:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,168,76,0.45); }
+.btn-outline-mauve {
+  background: transparent;
+  color: var(--mauve);
+  border: 1.5px solid var(--mauve);
+}
+.btn-outline-mauve:hover { background: var(--mauve); color: var(--blanc); transform: translateY(-2px); }
+.btn-outline-blanc {
+  background: transparent;
+  color: var(--blanc);
+  border: 1.5px solid rgba(255,255,255,0.55);
+}
+.btn-outline-blanc:hover { background: rgba(255,255,255,0.1); border-color: var(--blanc); transform: translateY(-2px); }
+.btn iconify-icon { transition: transform 0.25s ease; }
+.btn:hover iconify-icon { transform: translateX(3px) scale(1.15); }
+
+/* ============================================================
+   ANIMATIONS
+============================================================ */
+.reveal       { opacity:0; transform:translateY(32px); transition:opacity 0.7s ease, transform 0.7s ease; }
+.reveal-left  { opacity:0; transform:translateX(-32px); transition:opacity 0.7s ease, transform 0.7s ease; }
+.reveal-right { opacity:0; transform:translateX(32px); transition:opacity 0.7s ease, transform 0.7s ease; }
+.reveal.visible, .reveal-left.visible, .reveal-right.visible { opacity:1; transform:none; }
+
+iconify-icon { display:inline-flex; align-items:center; justify-content:center; vertical-align:middle; line-height:1; transition:transform 0.3s cubic-bezier(0.4,0,0.2,1), color 0.3s ease; }
+
+@keyframes iconPulse  { 0%,100%{transform:scale(1)} 50%{transform:scale(1.18)} }
+@keyframes iconBounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
+@keyframes iconSwing  { 0%,100%{transform:rotate(0deg)} 25%{transform:rotate(-12deg)} 75%{transform:rotate(12deg)} }
+@keyframes iconSpin   { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+@keyframes iconShake  { 0%,100%{transform:rotate(0deg)} 20%{transform:rotate(-15deg)} 40%{transform:rotate(12deg)} 60%{transform:rotate(-10deg)} 80%{transform:rotate(8deg)} }
+@keyframes iconGlow   { 0%,100%{filter:drop-shadow(0 0 0px currentColor)} 50%{filter:drop-shadow(0 0 6px currentColor)} }
+@keyframes fadeUp     { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:none} }
+@keyframes shimmer    { 0%{background-position:200% center} 100%{background-position:-200% center} }
+@keyframes floatBadge { 0%,100%{transform:translateY(0px)} 50%{transform:translateY(-6px)} }
+
+.icon-pulse    { animation: iconPulse 1.8s ease-in-out infinite; }
+.icon-bounce-y { animation: iconBounce 1.5s ease-in-out infinite; }
+.icon-swing    { animation: iconSwing 2s ease-in-out infinite; }
+.icon-spin     { animation: iconSpin 8s linear infinite; }
+.icon-shake    { animation: iconShake 2.5s ease-in-out infinite; }
+.icon-glow     { animation: iconGlow 2s ease-in-out infinite; }
+.icon-xs  { font-size:14px; width:14px; height:14px; }
+.icon-sm  { font-size:18px; width:18px; height:18px; }
+.icon-md  { font-size:24px; width:24px; height:24px; }
+.icon-lg  { font-size:32px; width:32px; height:32px; }
+.icon-xl  { font-size:48px; width:48px; height:48px; }
+.icon-or    { color: var(--or); }
+.icon-mauve { color: var(--mauve); }
+.icon-white { color: var(--blanc); }
+
+/* ============================================================
+   FLOATING PHONE BAR
+============================================================ */
+.phone-sticky {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  z-index: 999;
+}
+.phone-sticky-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(135deg, var(--or), var(--or-light));
+  color: var(--noir);
+  padding: 16px 28px;
+  border-radius: var(--radius-xl);
+  font-family: var(--font-corps);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 8px 32px rgba(201,168,76,0.5), 0 2px 8px rgba(0,0,0,0.15);
+  transition: all var(--transition);
+  animation: floatBadge 3s ease-in-out infinite;
+}
+.phone-sticky-btn:hover { transform: translateY(-3px) scale(1.03); box-shadow: 0 16px 48px rgba(201,168,76,0.6); }
+.phone-sticky-pulse {
+  width: 10px; height: 10px;
+  background: #2ecc71;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(46,204,113,0.5);
+  animation: pulseGreen 1.8s ease-in-out infinite;
+  flex-shrink: 0;
+}
+@keyframes pulseGreen { 0%{box-shadow:0 0 0 0 rgba(46,204,113,0.5)} 70%{box-shadow:0 0 0 10px rgba(46,204,113,0)} 100%{box-shadow:0 0 0 0 rgba(46,204,113,0)} }
+
+/* ============================================================
+   PAGE HERO
+============================================================ */
+.page-hero {
+  position: relative;
+  min-height: 62vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background: var(--noir);
+  padding-bottom: 80px;
+}
+.page-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1800&q=80');
+  background-size: cover;
+  background-position: center 50%;
+  z-index: 0;
+}
+.page-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    125deg,
+    rgba(14,14,14,0.92) 0%,
+    rgba(92,61,143,0.72) 55%,
+    rgba(14,14,14,0.80) 100%
+  );
+  z-index: 1;
+}
+.page-hero-radial {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 75% 55%, rgba(123,94,167,0.25) 0%, transparent 55%);
+  z-index: 2;
+  pointer-events: none;
+}
+/* Déco carte stylisée dans le hero */
+.page-hero-map-deco {
+  position: absolute;
+  right: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  opacity: 0.18;
+  pointer-events: none;
+}
+.page-hero-map-deco svg { width: 320px; height: 320px; }
+
+.page-hero-content {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  padding-top: 130px;
+}
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 28px;
+  letter-spacing: 0.5px;
+}
+.breadcrumb a { color: rgba(255,255,255,0.4); transition: color var(--transition-fast); }
+.breadcrumb a:hover { color: var(--or); }
+.page-hero h1 {
+  font-family: var(--font-titre);
+  font-size: clamp(38px, 4vw, 68px);
+  font-weight: 400;
+  color: var(--blanc);
+  line-height: 1.05;
+  margin-bottom: 22px;
+  max-width: 760px;
+  animation: fadeUp 0.9s ease both;
+}
+.page-hero h1 em { font-style: italic; color: var(--or-light); display: block; }
+.page-hero-desc {
+  font-size: 17px;
+  color: rgba(255,255,255,0.65);
+  max-width: 580px;
+  line-height: 1.85;
+  animation: fadeUp 0.9s 0.15s ease both;
+  margin-bottom: 36px;
+}
+/* Phone hero */
+.hero-phone-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 28px;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(201,168,76,0.35);
+  border-radius: var(--radius-xl);
+  backdrop-filter: blur(8px);
+  margin-bottom: 32px;
+  animation: fadeUp 0.9s 0.25s ease both;
+  transition: all var(--transition);
+}
+.hero-phone-badge:hover { background: rgba(201,168,76,0.12); border-color: var(--or); }
+.hero-phone-badge-icon {
+  width: 40px; height: 40px;
+  background: linear-gradient(135deg, var(--or), var(--or-light));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.hero-phone-text { line-height: 1.35; }
+.hero-phone-text small { font-size: 11px; color: rgba(255,255,255,0.4); letter-spacing: 1.5px; text-transform: uppercase; }
+.hero-phone-text strong { font-size: 20px; font-weight: 600; color: var(--blanc); letter-spacing: 0.5px; display: block; }
+
+.hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  animation: fadeUp 0.9s 0.35s ease both;
+}
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: var(--radius-xl);
+  font-size: 12px;
+  color: rgba(255,255,255,0.65);
+  letter-spacing: 0.5px;
+  backdrop-filter: blur(4px);
+  transition: all var(--transition-fast);
+}
+.hero-pill:hover { background: rgba(201,168,76,0.12); border-color: rgba(201,168,76,0.35); color: var(--or-light); }
+.hero-pill iconify-icon { color: var(--or); }
+
+/* ============================================================
+   INTRO MONTREAL – section principale
+============================================================ */
+.intro-mtl {
+  padding: var(--section-pad) 0;
+  background: var(--blanc-off);
+  position: relative;
+  overflow: hidden;
+}
+.intro-mtl::before {
+  content: 'MTL';
+  position: absolute;
+  right: -40px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-titre);
+  font-size: 280px;
+  font-weight: 300;
+  color: rgba(123,94,167,0.04);
+  pointer-events: none;
+  line-height: 1;
+  user-select: none;
+}
+.intro-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.intro-img-wrap { position: relative; }
+.intro-img {
+  width: 100%;
+  aspect-ratio: 3/3;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.intro-img-bg {
+  width: 100%; height: 100%;
+  background-image: url('/wp-content/uploads/2026/05/aerial-view-of-montreal-2026-03-13-04-23-17-utc-scaled.jpg');
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.7s ease;
+}
+.intro-img:hover .intro-img-bg { transform: scale(1.04); }
+
+/* Carte flottante chiffres */
+.intro-float-card {
+  position: absolute;
+  bottom: -28px;
+  right: -28px;
+  background: var(--blanc);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+  box-shadow: var(--shadow-md);
+  min-width: 200px;
+}
+.intro-float-card-title {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--or);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.intro-float-stats { display: flex; flex-direction: column; gap: 10px; }
+.intro-float-stat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.intro-float-stat-icon {
+  width: 28px; height: 28px;
+  background: var(--mauve-pale);
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.intro-float-stat-text { font-size: 12px; color: var(--gris-mid); line-height: 1.35; }
+.intro-float-stat-text strong { color: var(--noir); display: block; font-size: 13px; }
+
+/* Or accent */
+.intro-img-or-accent {
+  position: absolute;
+  top: -14px; right: -14px;
+  width: 56px; height: 56px;
+  background: linear-gradient(135deg, var(--or), var(--or-light));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 16px rgba(201,168,76,0.4);
+  z-index: 2;
+}
+
+.intro-desc {
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--gris-mid);
+  margin-bottom: 20px;
+}
+.intro-slogan-inline {
+  font-family: var(--font-titre);
+  font-size: 22px;
+  font-style: italic;
+  color: var(--mauve-deep);
+  border-left: 3px solid var(--or);
+  padding: 12px 20px;
+  background: var(--mauve-pale);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  margin: 28px 0;
+  line-height: 1.4;
+}
+
+/* Phone block inline */
+.phone-block-inline {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  background: var(--noir);
+  border-radius: var(--radius-md);
+  margin-bottom: 28px;
+  transition: background var(--transition-fast);
+}
+.phone-block-inline:hover { background: var(--noir-soft); }
+.phone-block-icon {
+  width: 48px; height: 48px;
+  background: linear-gradient(135deg, var(--or), var(--or-light));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.phone-block-text small { font-size: 11px; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 1.5px; }
+.phone-block-text strong { font-size: 22px; font-weight: 600; color: var(--blanc); display: block; letter-spacing: 0.5px; }
+.phone-block-text span { font-size: 12px; color: rgba(255,255,255,0.45); }
+
+.intro-checklist { display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; }
+.intro-check { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; color: var(--gris); line-height: 1.55; }
+.intro-check-icon {
+  width: 22px; height: 22px;
+  background: var(--mauve-pale);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 2px;
+}
+.intro-check-icon iconify-icon { font-size: 12px; color: var(--mauve); }
+.intro-cta { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* ============================================================
+   SECTION VILLES – grille
+============================================================ */
+.villes-section {
+  padding: var(--section-pad) 0;
+  background: var(--gris-light);
+  position: relative;
+}
+.villes-section::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 0%, rgba(123,94,167,0.06) 0%, transparent 55%);
+  pointer-events: none;
+}
+.villes-header { text-align: center; margin-bottom: 64px; }
+.villes-header .divider-or { margin: 20px auto 32px; }
+
+/* Grille villes */
+.villes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Carte ville */
+.ville-card {
+  background: var(--blanc);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(123,94,167,0.08);
+  transition: all var(--transition);
+  cursor: default;
+  position: relative;
+}
+.ville-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(123,94,167,0.2);
+}
+.ville-card-img {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  position: relative;
+}
+.ville-card-img-bg {
+  width: 100%; height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.6s ease;
+}
+.ville-card:hover .ville-card-img-bg { transform: scale(1.06); }
+.ville-card-img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(14,14,14,0.55) 0%, transparent 60%);
+}
+/* Numéro décoratif sur image */
+.ville-num-deco {
+  position: absolute;
+  bottom: 10px; right: 14px;
+  font-family: var(--font-titre);
+  font-size: 52px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.18);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+/* Badge région sur image */
+.ville-region-badge {
+  position: absolute;
+  top: 12px; left: 12px;
+  background: rgba(123,94,167,0.85);
+  backdrop-filter: blur(4px);
+  border-radius: var(--radius-xl);
+  padding: 4px 12px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--blanc);
+}
+
+.ville-card-body { padding: 22px 22px 24px; }
+.ville-card-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.ville-card-icon {
+  width: 38px; height: 38px;
+  background: var(--mauve-pale);
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  transition: background var(--transition-fast);
+}
+.ville-card:hover .ville-card-icon { background: var(--mauve); }
+.ville-card:hover .ville-card-icon iconify-icon { color: var(--blanc); }
+.ville-card-name {
+  font-family: var(--font-titre);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--noir);
+  line-height: 1.1;
+}
+.ville-card-desc {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--gris-mid);
+  margin-bottom: 16px;
+}
+.ville-card-services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.ville-tag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--mauve);
+  background: var(--mauve-pale);
+  padding: 4px 10px;
+  border-radius: var(--radius-xl);
+}
+.ville-card-phone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--gris-light);
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--noir);
+  transition: all var(--transition-fast);
+  border: 1px solid transparent;
+}
+.ville-card-phone:hover { background: var(--mauve-pale); border-color: var(--mauve-light); color: var(--mauve-deep); }
+.ville-card-phone iconify-icon { color: var(--mauve); }
+
+/* ============================================================
+   SECTION MONTRÉAL – grande ville en vedette
+============================================================ */
+.mtl-vedette {
+  padding: var(--section-pad) 0;
+  background: var(--blanc-off);
+  position: relative;
+  overflow: hidden;
+}
+.mtl-vedette::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 20% 80%, rgba(123,94,167,0.07) 0%, transparent 55%);
+  pointer-events: none;
+}
+.mtl-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.mtl-img-col { position: relative; }
+.mtl-img-main {
+  width: 100%;
+  aspect-ratio: 3/4;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.mtl-img-main-bg {
+  width: 100%; height: 100%;
+  background-image: url('/wp-content/uploads/2026/05/Yvenie0.jpg');
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.7s ease;
+}
+.mtl-img-main:hover .mtl-img-main-bg { transform: scale(1.04); }
+
+/* Petite image superposée */
+.mtl-img-mini {
+  position: absolute;
+  bottom: -24px;
+  right: -24px;
+  width: 180px;
+  height: 140px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 4px solid var(--blanc);
+}
+.mtl-img-mini-bg {
+  width: 100%; height: 100%;
+  background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&q=80');
+  background-size: cover;
+  background-position: center;
+}
+.mtl-or-accent {
+  position: absolute;
+  top: -14px; left: -14px;
+  width: 56px; height: 56px;
+  background: linear-gradient(135deg, var(--or), var(--or-light));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 16px rgba(201,168,76,0.4);
+  z-index: 2;
+}
+.mtl-deco-num {
+  position: absolute;
+  bottom: -20px; left: -10px;
+  font-family: var(--font-titre);
+  font-size: 160px;
+  font-weight: 300;
+  color: rgba(123,94,167,0.05);
+  line-height: 1;
+  pointer-events: none; user-select: none;
+}
+
+.mtl-h2 {
+  font-family: var(--font-titre);
+  font-size:clamp(32px, 4vw, 42px);
+  font-weight: 500;
+  color: var(--noir);
+  line-height: 1.08;
+  margin-bottom: 12px;
+}
+.mtl-h2 em { font-style: italic; color: var(--mauve); }
+.mtl-sub {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--mauve-light);
+  margin-bottom: 20px;
+}
+.mtl-desc {
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--gris-mid);
+  margin-bottom: 20px;
+}
+.mtl-quote {
+  font-family: var(--font-titre);
+  font-size: 20px;
+  font-style: italic;
+  color: var(--mauve-deep);
+  border-left: 3px solid var(--or);
+  padding: 14px 20px;
+  background: var(--mauve-pale);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  margin: 24px 0 28px;
+  line-height: 1.5;
+}
+
+/* Secteurs couverts Montréal */
+.mtl-secteurs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+.mtl-secteur {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--gris);
+  padding: 10px 14px;
+  background: var(--blanc);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(123,94,167,0.08);
+  transition: all var(--transition-fast);
+}
+.mtl-secteur:hover { border-color: var(--mauve-light); background: var(--mauve-pale); }
+.mtl-secteur iconify-icon { color: var(--or); flex-shrink: 0; }
+
+/* Phone block MTL */
+.mtl-phone {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  background: var(--noir);
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+  transition: background var(--transition-fast);
+}
+.mtl-phone:hover { background: var(--noir-soft); }
+.mtl-phone-icon {
+  width: 48px; height: 48px;
+  background: linear-gradient(135deg, var(--or), var(--or-light));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mtl-phone-text small { font-size: 11px; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 1.5px; }
+.mtl-phone-text strong { font-size: 22px; font-weight: 600; color: var(--blanc); display: block; letter-spacing: 0.5px; }
+.mtl-phone-text span { font-size: 12px; color: rgba(255,255,255,0.45); }
+
+.mtl-cta { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* ============================================================
+   BANDE PHONE CTA (mid-page)
+============================================================ */
+.phone-bande {
+  padding: 52px 0;
+  background: var(--mauve-deep);
+  position: relative;
+  overflow: hidden;
+}
+.phone-bande::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 70% 50%, rgba(201,168,76,0.12) 0%, transparent 55%);
+  pointer-events: none;
+}
+.phone-bande-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+.phone-bande-left { flex: 1; min-width: 300px; }
+.phone-bande-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--or);
+  margin-bottom: 8px;
+}
+.phone-bande-title {
+  font-family: var(--font-titre);
+  font-size: clamp(26px, 3.5vw, 40px);
+  font-weight: 400;
+  color: var(--blanc);
+  line-height: 1.2;
+}
+.phone-bande-title em { font-style: italic; color: var(--or-light); }
+.phone-bande-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.phone-number-big {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 28px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(201,168,76,0.35);
+  border-radius: var(--radius-xl);
+  backdrop-filter: blur(8px);
+  transition: all var(--transition-fast);
+}
+.phone-number-big:hover { background: rgba(201,168,76,0.15); border-color: var(--or); }
+.phone-number-big-icon {
+  width: 44px; height: 44px;
+  background: linear-gradient(135deg, var(--or), var(--or-light));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.phone-number-text small { font-size: 10px; color: rgba(255,255,255,0.45); text-transform: uppercase; letter-spacing: 1.5px; }
+.phone-number-text strong { font-size: 24px; font-weight: 700; color: var(--blanc); display: block; letter-spacing: 1px; }
+
+/* ============================================================
+   SECTION "POURQUOI LA RIVE-SUD"
+============================================================ */
+.pourquoi-section {
+  padding: var(--section-pad) 0;
+  background: var(--blanc);
+}
+.pourquoi-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+.pourquoi-h2 {
+  font-family: var(--font-titre);
+  font-size: clamp(32px, 4vw, 42px);
+  font-weight: 500;
+  color: var(--noir);
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+.pourquoi-h2 em { font-style: italic; color: var(--mauve); }
+.pourquoi-desc { font-size: 16px; line-height: 1.9; color: var(--gris-mid); margin-bottom: 28px; }
+
+.avantages-list { display: flex; flex-direction: column; gap: 16px; margin-bottom: 36px; }
+.avantage-item {
+  display: flex;
+  gap: 16px;
+  padding: 18px 20px;
+  background: var(--gris-light);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(123,94,167,0.08);
+  transition: all var(--transition-fast);
+}
+.avantage-item:hover { border-color: var(--mauve-light); transform: translateX(6px); }
+.avantage-icon {
+  width: 44px; height: 44px;
+  background: var(--mauve-pale);
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  transition: background var(--transition-fast);
+}
+.avantage-item:hover .avantage-icon { background: var(--mauve); }
+.avantage-item:hover .avantage-icon iconify-icon { color: var(--blanc); }
+.avantage-title { font-size: 15px; font-weight: 600; color: var(--noir); margin-bottom: 4px; }
+.avantage-desc  { font-size: 13px; line-height: 1.6; color: var(--gris-mid); }
+
+/* Grid Atouts côté droit */
+.atouts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.atout-card {
+  padding: 24px 20px;
+  background: var(--gris-light);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(123,94,167,0.08);
+  text-align: center;
+  transition: all var(--transition-fast);
+}
+.atout-card:hover { background: var(--mauve-pale); border-color: var(--mauve-light); transform: translateY(-4px); box-shadow: var(--shadow-sm); }
+.atout-icon {
+  width: 52px; height: 52px;
+  background: var(--blanc);
+  border-radius: var(--radius-md);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 14px;
+  box-shadow: var(--shadow-sm);
+}
+.atout-title { font-size: 14px; font-weight: 600; color: var(--noir); margin-bottom: 6px; line-height: 1.35; }
+.atout-desc  { font-size: 12px; line-height: 1.6; color: var(--gris-mid); }
+
+/* Phone mid section */
+.pourquoi-phone {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 22px;
+  background: var(--noir);
+  border-radius: var(--radius-md);
+  transition: background var(--transition-fast);
+}
+.pourquoi-phone:hover { background: var(--noir-soft); }
+.pourquoi-phone-icon {
+  width: 44px; height: 44px;
+  background: linear-gradient(135deg, var(--or), var(--or-light));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.pourquoi-phone-text small { font-size: 10px; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 1.5px; }
+.pourquoi-phone-text strong { font-size: 20px; font-weight: 600; color: var(--blanc); display: block; }
+.pourquoi-phone-text span { font-size: 11px; color: rgba(255,255,255,0.4); }
+
+/* ============================================================
+   CTA FINAL SOMBRE
+============================================================ */
+.cta-final {
+  position: relative;
+  padding: var(--section-pad) 0;
+  background: var(--noir-soft);
+  overflow: hidden;
+  text-align: center;
+}
+.cta-final::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1800&q=80');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.05;
+  z-index: 0;
+}
+.cta-final::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(123,94,167,0.2) 0%, transparent 65%);
+  z-index: 1;
+  pointer-events: none;
+}
+.cta-final .container { position: relative; z-index: 2; }
+.cta-slogan {
+  font-family: var(--font-titre);
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--blanc);
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+.cta-slogan span { color: var(--or-light); }
+.cta-sub {
+  font-size: 17px;
+  color: rgba(255,255,255,0.6);
+  max-width: 540px;
+  margin: 0 auto 20px;
+  line-height: 1.85;
+}
+/* Grand numéro de téléphone */
+.cta-phone-big {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 40px;
+  background: linear-gradient(135deg, var(--or), var(--or-light));
+  color: var(--noir);
+  border-radius: var(--radius-xl);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  box-shadow: 0 8px 40px rgba(201,168,76,0.5);
+  transition: all var(--transition);
+  margin-bottom: 20px;
+}
+.cta-phone-big:hover { transform: translateY(-3px); box-shadow: 0 16px 56px rgba(201,168,76,0.6); }
+.cta-phone-big iconify-icon { font-size: 28px; }
+
+.cta-horaires {
+  font-size: 13px;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1px;
+  margin-bottom: 36px;
+}
+.cta-btns { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+@media (max-width: 1100px) {
+  .villes-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 900px) {
+  :root { --section-pad: 70px; }
+  .container { padding: 0 24px; }
+  .intro-inner { grid-template-columns: 1fr; gap: 48px; }
+  .mtl-inner { grid-template-columns: 1fr; gap: 48px; }
+  .mtl-deco-num { display: none; }
+  .pourquoi-inner { grid-template-columns: 1fr; gap: 48px; }
+  .phone-bande-inner { flex-direction: column; text-align: center; }
+  .phone-bande-right { justify-content: center; }
+  .intro-float-card { display: none; }
+  .mtl-img-mini { display: none; }
+  .hero-pills { display: none; }
+}
+@media (max-width: 640px) {
+  .container { padding: 0 18px; }
+  .villes-grid { grid-template-columns: 1fr; }
+  .page-hero { min-height: 80vh; }
+  .page-hero h1 { font-size: 36px; }
+  .atouts-grid { grid-template-columns: 1fr; }
+  .mtl-secteurs { grid-template-columns: 1fr; }
+  .cta-phone-big { font-size: 20px; padding: 18px 28px; }
+  .cta-btns { flex-direction: column; align-items: center; }
+  .cta-btns .btn { width: 100%; max-width: 320px; justify-content: center; }
+  .phone-sticky { bottom: 16px; right: 16px; }
+  .phone-sticky-btn { padding: 12px 18px; font-size: 13px; }
+  .mtl-cta, .intro-cta { flex-direction: column; }
+  .mtl-cta .btn, .intro-cta .btn { justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     PAGE HERO
+============================================================ -->
+<section class="page-hero" aria-labelledby="villes-h1">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-radial"></div>
+
+  <!-- Déco SVG carte stylisée -->
+  <div class="page-hero-map-deco" aria-hidden="true">
+    <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="80" stroke="white" stroke-width="0.8" stroke-dasharray="4 4"/>
+      <circle cx="100" cy="100" r="55" stroke="white" stroke-width="0.5" stroke-dasharray="2 6"/>
+      <circle cx="100" cy="100" r="30" stroke="white" stroke-width="1"/>
+      <circle cx="100" cy="100" r="8" fill="white" fill-opacity="0.6"/>
+      <!-- Points villes -->
+      <circle cx="100" cy="45"  r="4" fill="#E2C97A"/>
+      <circle cx="145" cy="85"  r="4" fill="#E2C97A"/>
+      <circle cx="145" cy="130" r="4" fill="#E2C97A"/>
+      <circle cx="100" cy="155" r="4" fill="#E2C97A"/>
+      <circle cx="55"  cy="130" r="4" fill="#E2C97A"/>
+      <circle cx="55"  cy="85"  r="4" fill="#E2C97A"/>
+      <circle cx="70"  cy="58"  r="3" fill="white" fill-opacity="0.5"/>
+      <circle cx="130" cy="58"  r="3" fill="white" fill-opacity="0.5"/>
+      <!-- Lignes -->
+      <line x1="100" y1="100" x2="100" y2="45"  stroke="#E2C97A" stroke-width="0.6" stroke-opacity="0.5"/>
+      <line x1="100" y1="100" x2="145" y2="85"  stroke="#E2C97A" stroke-width="0.6" stroke-opacity="0.5"/>
+      <line x1="100" y1="100" x2="145" y2="130" stroke="#E2C97A" stroke-width="0.6" stroke-opacity="0.5"/>
+      <line x1="100" y1="100" x2="100" y2="155" stroke="#E2C97A" stroke-width="0.6" stroke-opacity="0.5"/>
+      <line x1="100" y1="100" x2="55"  y2="130" stroke="#E2C97A" stroke-width="0.6" stroke-opacity="0.5"/>
+      <line x1="100" y1="100" x2="55"  y2="85"  stroke="#E2C97A" stroke-width="0.6" stroke-opacity="0.5"/>
+    </svg>
+  </div>
+
+  <div class="container">
+    <div class="page-hero-content">
+
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <a href="#">Accueil</a>
+        <iconify-icon icon="solar:alt-arrow-right-bold" class="icon-xs"></iconify-icon>
+        <span>Régions desservies</span>
+      </nav>
+
+      <h1 id="villes-h1">
+        Courtière Immobilière Résidentielle à Montréal
+      </h1>
+      <p class="page-hero-desc">
+        Yvenie Jean Baptiste vous accompagne dans votre projet immobilier à travers toute la grande région de Montréal — Rive-Sud, centre-ville et banlieues — avec transparence, disponibilité et un dévouement sans failles.
+      </p>
+      <a href="tel:+15145717582" class="hero-phone-badge" aria-label="Appeler Yvenie">
+        <div class="hero-phone-badge-icon">
+          <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-md icon-shake" style="color:var(--noir);"></iconify-icon>
+        </div>
+        <div class="hero-phone-text">
+          <small>Disponible 7j/7 · 8h à 20h</small>
+          <strong>514 571-7582</strong>
+        </div>
+      </a>
+      <div class="hero-pills">
+        <div class="hero-pill"><iconify-icon icon="solar:map-point-bold-duotone" class="icon-xs icon-or"></iconify-icon>Montréal</div>
+        <div class="hero-pill"><iconify-icon icon="solar:map-point-bold-duotone" class="icon-xs icon-or"></iconify-icon>Longueuil</div>
+        <div class="hero-pill"><iconify-icon icon="solar:map-point-bold-duotone" class="icon-xs icon-or"></iconify-icon>Brossard</div>
+        <div class="hero-pill"><iconify-icon icon="solar:map-point-bold-duotone" class="icon-xs icon-or"></iconify-icon>Sainte-Julie</div>
+        <div class="hero-pill"><iconify-icon icon="solar:map-point-bold-duotone" class="icon-xs icon-or"></iconify-icon>Saint-Hubert</div>
+        <div class="hero-pill"><iconify-icon icon="solar:map-point-bold-duotone" class="icon-xs icon-or"></iconify-icon>Carignan</div>
+        <div class="hero-pill"><iconify-icon icon="solar:map-point-bold-duotone" class="icon-xs icon-or"></iconify-icon>Mont-Saint-Hilaire</div>
+        <div class="hero-pill"><iconify-icon icon="solar:map-point-bold-duotone" class="icon-xs icon-or"></iconify-icon>Belœil</div>
+        <div class="hero-pill"><iconify-icon icon="solar:map-point-bold-duotone" class="icon-xs icon-or"></iconify-icon>Candiac</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     INTRO MONTRÉAL
+============================================================ -->
+<section class="intro-mtl section-pad" aria-labelledby="intro-mtl-titre">
+  <div class="container">
+    <div class="intro-inner">
+
+      <div class="intro-img-wrap reveal-left">
+        <div class="intro-img">
+          <div class="intro-img-bg"></div>
+        </div>
+        <div class="intro-img-or-accent">
+          <iconify-icon icon="solar:city-bold-duotone" class="icon-md" style="color:var(--noir);"></iconify-icon>
+        </div>
+        <div class="intro-float-card">
+          <div class="intro-float-card-title">Zones desservies</div>
+          <div class="intro-float-stats">
+            <div class="intro-float-stat">
+              <div class="intro-float-stat-icon">
+                <iconify-icon icon="solar:map-point-bold-duotone" class="icon-sm icon-mauve icon-bounce-y"></iconify-icon>
+              </div>
+              <div class="intro-float-stat-text">
+                <strong>9 villes</strong>
+                sur la Rive-Sud et Montréal
+              </div>
+            </div>
+            <div class="intro-float-stat">
+              <div class="intro-float-stat-icon">
+                <iconify-icon icon="solar:clock-circle-bold-duotone" class="icon-sm icon-mauve icon-spin"></iconify-icon>
+              </div>
+              <div class="intro-float-stat-text">
+                <strong>7j/7 · 8h–20h</strong>
+                Toujours disponible
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="intro-text reveal-right">
+        <span class="label-eyebrow">Grande Région de Montréal</span>
+        <h2 class="titre-h2" id="intro-mtl-titre">
+          Votre courtière partout où vous avez besoin d'elle à Montréal
+        </h2>
+        <div class="divider-or"></div>
+
+        <p class="intro-desc">
+          Que vous souhaitiez acheter votre première maison à Longueuil, vendre votre condo à Brossard, ou investir dans une propriété à Mont-Saint-Hilaire, Yvenie Jean Baptiste est là pour vous guider. Son territoire de prédilection couvre l'ensemble de la Rive-Sud de Montréal et la grande région métropolitaine.
+        </p>
+        <p class="intro-desc">
+          Grâce à sa connaissance approfondie des marchés locaux, des dynamiques de quartier et des tendances de prix dans chaque secteur, Yvenie vous apporte une expertise géographique précieuse pour prendre les meilleures décisions.
+        </p>
+
+        <div class="intro-checklist">
+          <div class="intro-check">
+            <div class="intro-check-icon"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div>
+            <span><strong>Connaissance locale précise :</strong> marchés, quartiers, écoles, services, tendances de prix dans chaque ville.</span>
+          </div>
+          <div class="intro-check">
+            <div class="intro-check-icon"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div>
+            <span><strong>Réseau local solide :</strong> notaires, inspecteurs, courtiers hypothécaires et entrepreneurs de confiance dans chaque secteur.</span>
+          </div>
+          <div class="intro-check">
+            <div class="intro-check-icon"><iconify-icon icon="solar:check-circle-bold-duotone"></iconify-icon></div>
+            <span><strong>Disponibilité étendue :</strong> joignable 7 jours sur 7, de 8h à 20h, pour s'adapter à votre rythme de vie.</span>
+          </div>
+        </div>
+
+        <div class="intro-cta">
+          <a href="tel:+15145717582" class="btn btn-primary">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-sm icon-shake"></iconify-icon>
+            514 571-7582
+          </a>
+          <a href="/contact" class="btn btn-outline-mauve">
+            <iconify-icon icon="solar:calendar-add-bold-duotone" class="icon-sm icon-bounce-y"></iconify-icon>
+            Rendez-vous gratuit
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     BANDE TÉLÉPHONE 1
+============================================================ -->
+<div class="phone-bande" role="complementary" aria-label="Contact rapide">
+  <div class="container">
+    <div class="phone-bande-inner">
+      <div class="phone-bande-left reveal-left">
+        <div class="phone-bande-eyebrow">Prête à vous répondre</div>
+        <div class="phone-bande-title">
+          Un projet immobilier? <em>Parlons-en maintenant.</em>
+        </div>
+      </div>
+      <div class="phone-bande-right reveal-right">
+        <a href="tel:+15145717582" class="phone-number-big" aria-label="Appeler Yvenie">
+          <div class="phone-number-big-icon">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-md icon-shake" style="color:var(--noir);"></iconify-icon>
+          </div>
+          <div class="phone-number-text">
+            <small>Appel direct · Gratuit</small>
+            <strong>514 571-7582</strong>
+          </div>
+        </a>
+        <a href="/contact" class="btn btn-outline-blanc">
+          <iconify-icon icon="solar:calendar-add-bold-duotone" class="icon-sm icon-bounce-y"></iconify-icon>
+          Prendre rendez-vous
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     MONTRÉAL EN VEDETTE
+============================================================ -->
+<section class="mtl-vedette" aria-labelledby="mtl-h2">
+  <div class="container">
+    <div class="mtl-inner">
+
+      <div class="mtl-text reveal-right">
+        <span class="label-eyebrow">Ville principale</span>
+        <h2 class="mtl-h2" id="mtl-h2">
+          Courtière Immobilière Résidentielle <em>à Montréal</em>
+        </h2>
+        <p class="mtl-sub">Achat, vente et accompagnement dans la métropole québécoise</p>
+
+        <p class="mtl-desc">
+          Montréal est l'un des marchés immobiliers les plus dynamiques et diversifiés au Québec. Des condos lumineux du Plateau-Mont-Royal aux maisons familiales de Rosemont, en passant par les propriétés de Villeray ou Saint-Laurent, le marché montréalais offre une richesse de possibilités qui nécessite l'œil averti d'une courtière expérimentée.
+        </p>
+        <p class="mtl-desc">
+          Yvenie Jean Baptiste vous accompagne avec une connaissance fine des quartiers montréalais, de leurs tendances de prix, de leur profil démographique et de leurs projets de développement urbain. Que vous cherchiez à acheter ou à vendre à Montréal, vous bénéficiez d'un accompagnement stratégique personnalisé, de la première visite jusqu'à la remise des clés.
+        </p>
+
+        <div class="mtl-quote">
+          "À Montréal comme partout sur la Rive-Sud, je vous accompagne avec transparence et dévouement — votre projet est ma priorité."
+        </div>
+
+        <div class="mtl-cta">
+          <a href="tel:+15145717582" class="btn btn-primary">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-sm icon-shake"></iconify-icon>
+            Me contacter
+          </a>
+          <a href="/contact" class="btn btn-or">
+            <iconify-icon icon="solar:calendar-add-bold-duotone" class="icon-sm icon-bounce-y"></iconify-icon>
+            Demander une consultation
+          </a>
+        </div>
+      </div>
+	  
+      <div class="mtl-img-col reveal-left">
+        <div class="mtl-img-main">
+          <div class="mtl-img-main-bg"></div>
+        </div>
+        <div class="mtl-img-mini">
+          <div class="mtl-img-mini-bg"></div>
+        </div>
+        <div class="mtl-or-accent">
+          <iconify-icon icon="solar:city-bold-duotone" class="icon-md" style="color:var(--noir);"></iconify-icon>
+        </div>
+        <div class="mtl-deco-num">MTL</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION VILLES RIVE-SUD
+============================================================ -->
+<section class="villes-section" aria-labelledby="villes-section-titre">
+  <div class="container">
+
+    <div class="villes-header reveal">
+      <span class="label-eyebrow">Rive-Sud de Montréal</span>
+      <h2 class="titre-h2" id="villes-section-titre">
+        Villes desservies sur la <em>Rive-Sud</em>
+      </h2>
+      <div class="divider-or"></div>
+      <p class="texte-lead" style="max-width:620px;margin:0 auto;">
+        De Longueuil à Candiac, de Sainte-Julie à Mont-Saint-Hilaire, Yvenie Jean Baptiste est votre référence immobilière sur toute la Rive-Sud — appelez au <a href="tel:+15145717582" style="color:var(--mauve);font-weight:600;">514 571-7582</a>.
+      </p>
+    </div>
+
+    <div class="villes-grid">
+
+      <!-- LONGUEUIL -->
+      <article class="ville-card reveal" style="transition-delay:0.05s;">
+        <div class="ville-card-img">
+          <div class="ville-card-img-bg" style="background-image:url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80');"></div>
+          <div class="ville-card-img-overlay"></div>
+          <div class="ville-region-badge">Rive-Sud</div>
+          <div class="ville-num-deco">01</div>
+        </div>
+        <div class="ville-card-body">
+          <div class="ville-card-head">
+            <div class="ville-card-icon">
+              <iconify-icon icon="solar:city-bold-duotone" class="icon-sm icon-mauve icon-pulse"></iconify-icon>
+            </div>
+            <h3 class="ville-card-name">Longueuil</h3>
+          </div>
+          <p class="ville-card-desc">
+            Ville centrale de la Rive-Sud, Longueuil offre un marché immobilier varié : maisons unifamiliales, condos et plex dans des quartiers comme Saint-Hubert, Greenfield Park et Vieux-Longueuil. Idéal pour les familles et les professionnels.
+          </p>
+          <div class="ville-card-services">
+            <span class="ville-tag">Achat maison</span>
+            <span class="ville-tag">Vente condo</span>
+            <span class="ville-tag">Plex</span>
+          </div>
+          <a href="tel:+15145717582" class="ville-card-phone" aria-label="Appeler pour Longueuil">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-sm icon-shake"></iconify-icon>
+            514 571-7582
+          </a>
+        </div>
+      </article>
+
+      <!-- BROSSARD -->
+      <article class="ville-card reveal" style="transition-delay:0.1s;">
+        <div class="ville-card-img">
+          <div class="ville-card-img-bg" style="background-image:url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600&q=80'); background-position:center 35%;"></div>
+          <div class="ville-card-img-overlay"></div>
+          <div class="ville-region-badge">Rive-Sud</div>
+          <div class="ville-num-deco">02</div>
+        </div>
+        <div class="ville-card-body">
+          <div class="ville-card-head">
+            <div class="ville-card-icon">
+              <iconify-icon icon="solar:home-smile-bold-duotone" class="icon-sm icon-mauve icon-bounce-y"></iconify-icon>
+            </div>
+            <h3 class="ville-card-name">Brossard</h3>
+          </div>
+          <p class="ville-card-desc">
+            Reconnue pour son dynamisme, Brossard attire jeunes familles et investisseurs. Le quartier DIX30, les accès rapides à Montréal par le pont Samuel-De Champlain et une offre immobilière diversifiée en font une ville très prisée.
+          </p>
+          <div class="ville-card-services">
+            <span class="ville-tag">Achat maison</span>
+            <span class="ville-tag">Condo neuf</span>
+            <span class="ville-tag">Investissement</span>
+          </div>
+          <a href="tel:+15145717582" class="ville-card-phone" aria-label="Appeler pour Brossard">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-sm icon-shake"></iconify-icon>
+            514 571-7582
+          </a>
+        </div>
+      </article>
+
+      <!-- SAINTE-JULIE -->
+      <article class="ville-card reveal" style="transition-delay:0.15s;">
+        <div class="ville-card-img">
+          <div class="ville-card-img-bg" style="background-image:url('https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=600&q=80');"></div>
+          <div class="ville-card-img-overlay"></div>
+          <div class="ville-region-badge">Rive-Sud</div>
+          <div class="ville-num-deco">03</div>
+        </div>
+        <div class="ville-card-body">
+          <div class="ville-card-head">
+            <div class="ville-card-icon">
+              <iconify-icon icon="solar:tree-bold-duotone" class="icon-sm icon-mauve icon-swing"></iconify-icon>
+            </div>
+            <h3 class="ville-card-name">Sainte-Julie</h3>
+          </div>
+          <p class="ville-card-desc">
+            Sainte-Julie séduit par sa qualité de vie exceptionnelle, ses espaces verts, ses parcs et ses propriétés familiales spacieuses. Une destination de choix pour ceux qui souhaitent combiner nature, calme et accès rapide à Montréal.
+          </p>
+          <div class="ville-card-services">
+            <span class="ville-tag">Maison familiale</span>
+            <span class="ville-tag">Terrain</span>
+            <span class="ville-tag">Vente</span>
+          </div>
+          <a href="tel:+15145717582" class="ville-card-phone" aria-label="Appeler pour Sainte-Julie">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-sm icon-shake"></iconify-icon>
+            514 571-7582
+          </a>
+        </div>
+      </article>
+
+      <!-- SAINT-HUBERT -->
+      <article class="ville-card reveal" style="transition-delay:0.2s;">
+        <div class="ville-card-img">
+          <div class="ville-card-img-bg" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80');"></div>
+          <div class="ville-card-img-overlay"></div>
+          <div class="ville-region-badge">Longueuil</div>
+          <div class="ville-num-deco">04</div>
+        </div>
+        <div class="ville-card-body">
+          <div class="ville-card-head">
+            <div class="ville-card-icon">
+              <iconify-icon icon="solar:home-add-bold-duotone" class="icon-sm icon-mauve icon-glow"></iconify-icon>
+            </div>
+            <h3 class="ville-card-name">Saint-Hubert</h3>
+          </div>
+          <p class="ville-card-desc">
+            Arrondissement de Longueuil, Saint-Hubert propose un excellent rapport qualité-prix avec ses maisons bien établies, ses quartiers résidentiels tranquilles et ses bonnes infrastructures. Parfait pour les familles à la recherche de stabilité.
+          </p>
+          <div class="ville-card-services">
+            <span class="ville-tag">Maison</span>
+            <span class="ville-tag">Achat</span>
+            <span class="ville-tag">Vente</span>
+          </div>
+          <a href="tel:+15145717582" class="ville-card-phone" aria-label="Appeler pour Saint-Hubert">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-sm icon-shake"></iconify-icon>
+            514 571-7582
+          </a>
+        </div>
+      </article>
+
+      <!-- CARIGNAN -->
+      <article class="ville-card reveal" style="transition-delay:0.25s;">
+        <div class="ville-card-img">
+          <div class="ville-card-img-bg" style="background-image:url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80');"></div>
+          <div class="ville-card-img-overlay"></div>
+          <div class="ville-region-badge">Montérégie</div>
+          <div class="ville-num-deco">05</div>
+        </div>
+        <div class="ville-card-body">
+          <div class="ville-card-head">
+            <div class="ville-card-icon">
+              <iconify-icon icon="solar:sun-bold-duotone" class="icon-sm icon-mauve icon-spin"></iconify-icon>
+            </div>
+            <h3 class="ville-card-name">Carignan</h3>
+          </div>
+          <p class="ville-card-desc">
+            Carignan est un havre de paix entre nature et élégance. Ses propriétés haut de gamme, ses terrains boisés et ses accès aux plans d'eau en font un choix recherché pour ceux qui souhaitent vivre dans un environnement prestige.
+          </p>
+          <div class="ville-card-services">
+            <span class="ville-tag">Luxe</span>
+            <span class="ville-tag">Grand terrain</span>
+            <span class="ville-tag">Achat</span>
+          </div>
+          <a href="tel:+15145717582" class="ville-card-phone" aria-label="Appeler pour Carignan">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-sm icon-shake"></iconify-icon>
+            514 571-7582
+          </a>
+        </div>
+      </article>
+
+      <!-- MONT-SAINT-HILAIRE -->
+      <article class="ville-card reveal" style="transition-delay:0.3s;">
+        <div class="ville-card-img">
+          <div class="ville-card-img-bg" style="background-image:url('https://images.unsplash.com/photo-1449844908441-8829872d2607?w=600&q=80');"></div>
+          <div class="ville-card-img-overlay"></div>
+          <div class="ville-region-badge">Montérégie</div>
+          <div class="ville-num-deco">06</div>
+        </div>
+        <div class="ville-card-body">
+          <div class="ville-card-head">
+            <div class="ville-card-icon">
+              <iconify-icon icon="solar:mountains-bold-duotone" class="icon-sm icon-mauve icon-pulse"></iconify-icon>
+            </div>
+            <h3 class="ville-card-name">Mont-Saint-Hilaire</h3>
+          </div>
+          <p class="ville-card-desc">
+            Nichée au pied du mont Saint-Hilaire, cette ville offre un cadre de vie exceptionnel. Ses maisons architecturalement distinctives, ses rues arborées et son marché culturel dynamique attirent une clientèle exigeante et raffinée.
+          </p>
+          <div class="ville-card-services">
+            <span class="ville-tag">Maison premium</span>
+            <span class="ville-tag">Nature</span>
+            <span class="ville-tag">Achat & Vente</span>
+          </div>
+          <a href="tel:+15145717582" class="ville-card-phone" aria-label="Appeler pour Mont-Saint-Hilaire">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-sm icon-shake"></iconify-icon>
+            514 571-7582
+          </a>
+        </div>
+      </article>
+
+      <!-- BELŒIL -->
+      <article class="ville-card reveal" style="transition-delay:0.35s;">
+        <div class="ville-card-img">
+          <div class="ville-card-img-bg" style="background-image:url('https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&q=80');"></div>
+          <div class="ville-card-img-overlay"></div>
+          <div class="ville-region-badge">Montérégie</div>
+          <div class="ville-num-deco">07</div>
+        </div>
+        <div class="ville-card-body">
+          <div class="ville-card-head">
+            <div class="ville-card-icon">
+              <iconify-icon icon="solar:waterdrops-bold-duotone" class="icon-sm icon-mauve icon-bounce-y"></iconify-icon>
+            </div>
+            <h3 class="ville-card-name">Belœil</h3>
+          </div>
+          <p class="ville-card-desc">
+            Belœil borde la Richelieu et offre un charme indéniable avec ses quartiers historiques, ses bords de rivière et ses propriétés qui mélangent cachet et modernité. Un marché en forte demande, idéal pour les acheteurs visionnaires.
+          </p>
+          <div class="ville-card-services">
+            <span class="ville-tag">Bord de rivière</span>
+            <span class="ville-tag">Maison</span>
+            <span class="ville-tag">Cachet</span>
+          </div>
+          <a href="tel:+15145717582" class="ville-card-phone" aria-label="Appeler pour Belœil">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-sm icon-shake"></iconify-icon>
+            514 571-7582
+          </a>
+        </div>
+      </article>
+
+      <!-- CANDIAC -->
+      <article class="ville-card reveal" style="transition-delay:0.4s;">
+        <div class="ville-card-img">
+          <div class="ville-card-img-bg" style="background-image:url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=600&q=80');"></div>
+          <div class="ville-card-img-overlay"></div>
+          <div class="ville-region-badge">Rive-Sud</div>
+          <div class="ville-num-deco">08</div>
+        </div>
+        <div class="ville-card-body">
+          <div class="ville-card-head">
+            <div class="ville-card-icon">
+              <iconify-icon icon="solar:star-bold-duotone" class="icon-sm icon-mauve icon-glow"></iconify-icon>
+            </div>
+            <h3 class="ville-card-name">Candiac</h3>
+          </div>
+          <p class="ville-card-desc">
+            Candiac se distingue par ses développements résidentiels modernes, ses propriétés neuves et ses quartiers bien planifiés. Une ville en pleine croissance qui offre d'excellentes opportunités pour les acheteurs et les investisseurs avertis.
+          </p>
+          <div class="ville-card-services">
+            <span class="ville-tag">Neuf</span>
+            <span class="ville-tag">Développement</span>
+            <span class="ville-tag">Investissement</span>
+          </div>
+          <a href="tel:+15145717582" class="ville-card-phone" aria-label="Appeler pour Candiac">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-sm icon-shake"></iconify-icon>
+            514 571-7582
+          </a>
+        </div>
+      </article>
+
+    </div><!-- /villes-grid -->
+  </div>
+</section>
+
+<!-- ============================================================
+     POURQUOI LA RIVE-SUD
+============================================================ -->
+<section class="pourquoi-section" aria-labelledby="pourquoi-titre">
+  <div class="container">
+    <div class="pourquoi-inner">
+
+      <div class="pourquoi-text reveal-left">
+        <span class="label-eyebrow">Pourquoi la Rive-Sud?</span>
+        <h2 class="pourquoi-h2" id="pourquoi-titre">
+          Un marché immobilier plein d'opportunités
+        </h2>
+        <div class="divider-or"></div>
+
+        <p class="pourquoi-desc">
+          La Rive-Sud de Montréal connaît depuis plusieurs années une valorisation immobilière soutenue, portée par une qualité de vie exceptionnelle, des infrastructures modernes et une accessibilité croissante. S'y installer, c'est choisir le meilleur des deux mondes : la proximité de la métropole et la sérénité de la banlieue.
+        </p>
+
+        <div class="avantages-list">
+          <div class="avantage-item">
+            <div class="avantage-icon">
+              <iconify-icon icon="solar:bus-bold-duotone" class="icon-sm icon-mauve icon-bounce-y"></iconify-icon>
+            </div>
+            <div class="avantage-content">
+              <div class="avantage-title">Accessibilité et transports</div>
+              <div class="avantage-desc">Pont Samuel-De Champlain, REM en service, autoroutes 10, 20 et 30 — la Rive-Sud est parfaitement connectée à Montréal.</div>
+            </div>
+          </div>
+          <div class="avantage-item">
+            <div class="avantage-icon">
+              <iconify-icon icon="solar:people-nearby-bold-duotone" class="icon-sm icon-mauve icon-pulse"></iconify-icon>
+            </div>
+            <div class="avantage-content">
+              <div class="avantage-title">Qualité de vie supérieure</div>
+              <div class="avantage-desc">Espaces verts, écoles performantes, parcs, commerces et services de proximité dans chaque ville.</div>
+            </div>
+          </div>
+          <div class="avantage-item">
+            <div class="avantage-icon">
+              <iconify-icon icon="solar:chart-2-bold-duotone" class="icon-sm icon-mauve icon-glow"></iconify-icon>
+            </div>
+            <div class="avantage-content">
+              <div class="avantage-title">Marché en valorisation continue</div>
+              <div class="avantage-desc">La Rive-Sud affiche une stabilité et une croissance de valeur qui en font un investissement immobilier sûr et rentable.</div>
+            </div>
+          </div>
+          <div class="avantage-item">
+            <div class="avantage-icon">
+              <iconify-icon icon="solar:home-2-bold-duotone" class="icon-sm icon-mauve icon-swing"></iconify-icon>
+            </div>
+            <div class="avantage-content">
+              <div class="avantage-title">Diversité de l'offre immobilière</div>
+              <div class="avantage-desc">Des maisons unifamiliales aux condos modernes, en passant par les propriétés de prestige — un choix pour chaque profil.</div>
+            </div>
+          </div>
+        </div>
+
+        <a href="tel:+15145717582" class="pourquoi-phone" aria-label="Appeler Yvenie">
+          <div class="pourquoi-phone-icon">
+            <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-md icon-shake" style="color:var(--noir);"></iconify-icon>
+          </div>
+          <div class="pourquoi-phone-text">
+            <small>Votre courtière Rive-Sud</small>
+            <strong>514 571-7582</strong>
+            <span>Disponible 7j/7 · 8h à 20h</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="reveal-right">
+        <div class="atouts-grid">
+          <div class="atout-card">
+            <div class="atout-icon">
+              <iconify-icon icon="solar:shield-check-bold-duotone" class="icon-md icon-mauve icon-pulse"></iconify-icon>
+            </div>
+            <div class="atout-title">Transactions 100% sécurisées</div>
+            <div class="atout-desc">Maîtrise des lois et formulaires OACIQ pour votre protection totale.</div>
+          </div>
+          <div class="atout-card">
+            <div class="atout-icon">
+              <iconify-icon icon="solar:hand-shake-bold-duotone" class="icon-md icon-mauve icon-swing"></iconify-icon>
+            </div>
+            <div class="atout-title">Négociation experte</div>
+            <div class="atout-desc">Défense habile de vos intérêts à chaque étape de la transaction.</div>
+          </div>
+          <div class="atout-card">
+            <div class="atout-icon">
+              <iconify-icon icon="solar:eye-bold-duotone" class="icon-md icon-mauve icon-glow"></iconify-icon>
+            </div>
+            <div class="atout-title">Transparence totale</div>
+            <div class="atout-desc">Vous êtes informé(e) à chaque étape, sans surprise ni langue de bois.</div>
+          </div>
+          <div class="atout-card">
+            <div class="atout-icon">
+              <iconify-icon icon="solar:clock-circle-bold-duotone" class="icon-md icon-mauve icon-spin"></iconify-icon>
+            </div>
+            <div class="atout-title">Disponibilité 7j/7</div>
+            <div class="atout-desc">Joignable de 8h à 20h, tous les jours, pour s'adapter à votre vie.</div>
+          </div>
+          <div class="atout-card">
+            <div class="atout-icon">
+              <iconify-icon icon="solar:heart-bold-duotone" class="icon-md icon-mauve icon-pulse"></iconify-icon>
+            </div>
+            <div class="atout-title">Approche humaine</div>
+            <div class="atout-desc">Écoute, empathie et accompagnement personnalisé pour votre sérénité.</div>
+          </div>
+          <div class="atout-card">
+            <div class="atout-icon">
+              <iconify-icon icon="solar:diploma-bold-duotone" class="icon-md icon-mauve icon-bounce-y"></iconify-icon>
+            </div>
+            <div class="atout-title">Encadrée par l'OACIQ</div>
+            <div class="atout-desc">Exercice professionnel rigoureux sous la supervision de l'OACIQ.</div>
+          </div>
+          <div class="atout-card" style="grid-column:1/-1;">
+            <div class="atout-icon">
+              <iconify-icon icon="solar:phone-calling-bold-duotone" class="icon-md icon-mauve icon-shake"></iconify-icon>
+            </div>
+            <div class="atout-title">Joignez-moi maintenant</div>
+            <div class="atout-desc">
+              <a href="tel:+15145717582" style="color:var(--mauve);font-weight:700;font-size:18px;display:block;margin-top:4px;">514 571-7582</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CTA FINAL
+============================================================ -->
+<section class="cta-final" aria-label="Appel à l'action final">
+  <div class="container">
+    <div class="reveal">
+      <span class="label-eyebrow">Votre projet commence ici</span>
+      <p class="cta-slogan">
+        À vos côtés avec transparence et dévouement!
+      </p>
+      <p class="cta-sub">
+        Que vous souhaitiez acheter ou vendre une propriété à Montréal, Longueuil, Brossard, Sainte-Julie ou dans toute la grande région — commencez par un simple appel.
+      </p>
+      <div class="cta-horaires">
+        <iconify-icon icon="solar:clock-circle-bold-duotone" class="icon-sm icon-or"></iconify-icon>
+        &nbsp; Disponible tous les jours · 8h00 à 20h00
+      </div>
+      <div class="cta-btns">
+        <a href="mailto:y-jean-baptiste@hotmail.com" class="btn btn-outline-blanc">
+          <iconify-icon icon="solar:letter-bold-duotone" class="icon-sm icon-bounce-y"></iconify-icon>
+          y-jean-baptiste@hotmail.com
+        </a>
+        <a href="#" class="btn btn-or">
+          <iconify-icon icon="solar:calendar-add-bold-duotone" class="icon-sm icon-bounce-y"></iconify-icon>
+          Prendre rendez-vous
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     JAVASCRIPT
+============================================================ -->
+<script>
+/* ---- Scroll Reveal ---- */
+(function() {
+  const els = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.06, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(el => io.observe(el));
+})();
+
+/* ---- Highlight hero phone badge on load ---- */
+(function() {
+  const badge = document.querySelector('.hero-phone-badge');
+  if (badge) {
+    setTimeout(() => { badge.style.borderColor = 'rgba(201,168,76,0.6)'; }, 1200);
+    setTimeout(() => { badge.style.borderColor = ''; }, 2200);
+  }
+})();
+</script>
+
+</body>
+</html>
